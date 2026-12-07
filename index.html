@@ -1,0 +1,3478 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ARMIN° — Pure Wheat Macaroni &amp; Pasta</title>
+  <meta name="description" content="Armin Food Industries (arminmacaron.af): Premium natural wheat macaroni with zero chemical additives across Armin, Aso, Armin Sharq, and Pahlawan brands." />
+  <meta property="og:title" content="ARMIN° — Pure Wheat Macaroni &amp; Pasta" />
+  <meta property="og:description" content="Armin Food Industries (arminmacaron.af): Premium natural wheat macaroni with zero chemical additives across Armin, Aso, Armin Sharq, and Pahlawan brands." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200..700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F9F3E8;
+      --ghost: #F2E4CE;
+      --ink: #382F29;
+      --muted: #73685F;
+      --line: #E4D7C8;
+      --dot: #CFC4B8;
+
+      --n: calc(100vw / 1440);
+      --u: min(calc(100vw / 1440), calc(100vh / 900));
+
+      --prod-0-shells: url('/assets/aistudio/Shells_995032f8.png');
+      --prod-0-fusilli: url('/assets/aistudio/fusilli_7b0c0ab0.png');
+      --prod-0-cavatappi: url('/assets/aistudio/Cavatappi_13554b90.png');
+      --prod-0: var(--prod-0-shells);
+      --assu-shells: url('/assets/aistudio/ASSU_Shells_PASTA_8f4ac428.png');
+      --assu-fusilli: url('/assets/aistudio/ASSU_fusilli_PASTA_7af1abe8.png');
+      --assu-cavatappi: url('/assets/aistudio/ASSU_Cavatappi_PASTA_f3f098c4.png');
+      --aysan-shells: url('/assets/aistudio/AYSAN_Shells_Pasta_aa55c938.png');
+      --aysan-fusilli: url('/assets/aistudio/AYSAN_fusilli_Pasta_2c11b959.png');
+      --aysan-cavatappi: url('/assets/aistudio/AYSAN_Cavatappi_Pasta_20f8e3ac.png');
+      --aysan-tri-shells: url('/assets/aistudio/Tri-Color_Shell_Pasta_Package_d48db41e.png');
+      --aysan-tri-fusilli: url('/assets/aistudio/Tri-Color_Fusilli_Aysan_Pasta_Package_e84ae2ef.png');
+      --aysan-tri-cavatappi: url('/assets/aistudio/Aysan_Tri-Color_Cavatappi_Pasta_Package_d017cd3d.png');
+      --prod-1: url('/src/assets/images/prod-1.png');
+      --prod-2: url('/src/assets/images/prod-2.png');
+      --prod-3: url('/src/assets/images/prod-3.png');
+      --prod-4: url('/src/assets/images/prod-4.png');
+      --prod-5: url('/src/assets/images/prod-0.png');
+      --spag-armin: url('/assets/collections/spaghetti-armin.png');
+      --spag-aso: url('/assets/collections/spaghetti-aso.png');
+      --spag-gold: url('/assets/collections/spaghetti-gold.png');
+      --bulk5-armin: url('/assets/collections/pasta-5kg-armin.png');
+      --bulk20-armin: url('/assets/collections/bulk-20kg-armin.png');
+      --bulk20-pahlawan: url('/assets/collections/bulk-20kg-pahlawan.png');
+      --bulk20-aso: url('/assets/collections/bulk-20kg-aso.png');
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      overflow: clip;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Inter', system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    .hero {
+      position: relative;
+      width: 100vw;
+      height: 100vh;
+      height: 100dvh;
+      overflow: hidden;
+      overflow: clip;
+      background: var(--bg);
+    }
+
+    .caps {
+      font-size: max(9px, calc(10.5 * var(--n)));
+      font-weight: 500;
+      letter-spacing: .32em;
+      text-transform: uppercase;
+      line-height: 1.62;
+    }
+
+    .rv {
+      opacity: 0 !important;
+    }
+
+    /* Edge Chrome */
+    .logo {
+      position: absolute;
+      left: calc(46 * var(--n));
+      top: calc(30 * var(--n));
+      font-size: max(22px, calc(30 * var(--n)));
+      font-weight: 700;
+      letter-spacing: -0.035em;
+      line-height: 1;
+      color: var(--ink);
+      text-decoration: none;
+      z-index: 400;
+      white-space: nowrap;
+    }
+
+    .logo sup {
+      font-size: .5em;
+      font-weight: 500;
+      vertical-align: .9em;
+      margin-left: .04em;
+    }
+
+    .tagline {
+      position: absolute;
+      left: 50%;
+      top: calc(37 * var(--n));
+      transform: translateX(-50%);
+      text-align: center;
+      white-space: nowrap;
+      padding-left: .32em;
+      margin: 0;
+      z-index: 400;
+      pointer-events: none;
+    }
+
+    .nav {
+      position: absolute;
+      right: calc(39 * var(--n));
+      top: calc(32 * var(--n));
+      display: flex;
+      align-items: center;
+      gap: calc(16 * var(--n));
+      z-index: 400;
+    }
+
+    .nav-link {
+      font-size: max(9px, calc(9.5 * var(--n)));
+      color: var(--ink);
+      text-decoration: none;
+      white-space: nowrap;
+      transition: opacity .2s ease;
+    }
+
+    .nav-link:hover {
+      opacity: .65;
+    }
+
+    .bag {
+      position: relative;
+      width: max(28px, calc(35 * var(--n)));
+      height: max(28px, calc(35 * var(--n)));
+      border: 1px solid var(--line);
+      border-radius: 50%;
+      background: transparent;
+      color: var(--ink);
+      display: grid;
+      place-items: center;
+      padding: 0;
+      cursor: pointer;
+      transition: border-color .2s ease;
+    }
+
+    .bag:hover {
+      border-color: var(--ink);
+    }
+
+    .bag svg {
+      width: 42%;
+      height: 42%;
+      display: block;
+    }
+
+    .badge {
+      position: absolute;
+      top: -5px;
+      right: -5px;
+      min-width: 17px;
+      height: 17px;
+      padding: 0 4.5px;
+      border-radius: 999px;
+      background: var(--ink);
+      color: var(--bg);
+      font-size: 9.5px;
+      font-weight: 600;
+      letter-spacing: 0;
+      line-height: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transform: scale(0);
+      transition: transform .45s cubic-bezier(.34,1.56,.64,1);
+      pointer-events: none;
+    }
+
+    .badge.show {
+      transform: scale(1);
+    }
+
+    .lbl-left {
+      position: absolute;
+      left: calc(46 * var(--n));
+      top: calc(131 * var(--n));
+      margin: 0;
+      z-index: 400;
+      pointer-events: none;
+    }
+
+    .lbl-right {
+      position: absolute;
+      right: calc(38 * var(--n));
+      top: calc(132 * var(--n));
+      margin: 0;
+      text-align: right;
+      z-index: 400;
+      pointer-events: none;
+    }
+
+    .lbl-vert {
+      position: absolute;
+      left: calc(26 * var(--n));
+      top: calc(447 * var(--n));
+      width: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      white-space: nowrap;
+      font-size: max(8px, calc(9 * var(--n)));
+      transform: translateY(-50%) rotate(-90deg);
+      margin: 0;
+      z-index: 400;
+      pointer-events: none;
+    }
+
+    /* Right-edge vertical collection switcher */
+    .col-rail {
+      position: absolute;
+      right: calc(38 * var(--n));
+      top: 50%;
+      transform: translateY(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: calc(6 * var(--n));
+      z-index: 400;
+      transition: opacity .38s ease, transform .42s ease;
+    }
+
+    .hero.detail .col-rail {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .col-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: calc(10 * var(--n));
+      min-height: 36px;
+      padding: 6px 0 6px 8px;
+      background: none;
+      border: none;
+      color: var(--muted);
+      font-family: inherit;
+      font-size: max(8.5px, calc(9.5 * var(--n)));
+      font-weight: 500;
+      letter-spacing: .28em;
+      text-transform: uppercase;
+      line-height: 1;
+      white-space: nowrap;
+      cursor: pointer;
+      opacity: .62;
+      transition: color .24s ease, opacity .24s ease;
+    }
+
+    .col-btn:hover {
+      color: var(--ink);
+      opacity: .92;
+    }
+
+    .col-btn.active {
+      color: var(--ink);
+      opacity: 1;
+    }
+
+    .col-btn:focus-visible {
+      outline: 2px solid var(--ink);
+      outline-offset: 4px;
+    }
+
+    .col-dash {
+      display: inline-block;
+      width: calc(14 * var(--n));
+      min-width: 12px;
+      height: 1px;
+      background: currentColor;
+      transition: width .35s cubic-bezier(.22,1,.36,1);
+    }
+
+    .col-btn.active .col-dash {
+      width: calc(28 * var(--n));
+      min-width: 22px;
+    }
+
+    .index {
+      position: absolute;
+      left: calc(46 * var(--n));
+      bottom: calc(52 * var(--n));
+      display: flex;
+      align-items: center;
+      z-index: 400;
+      pointer-events: none;
+    }
+
+    .num-wrap {
+      height: 1em;
+      overflow: hidden;
+      font-size: max(30px, calc(50 * var(--n)));
+      font-weight: 200;
+      letter-spacing: -0.04em;
+      line-height: 1;
+    }
+
+    .num {
+      display: block;
+      transform: translateY(0);
+      will-change: transform;
+    }
+
+    .bar {
+      width: 1px;
+      height: calc(28 * var(--n));
+      background: var(--ink);
+      opacity: .45;
+      margin: 0 calc(20 * var(--n));
+      flex-shrink: 0;
+    }
+
+    .idx-labels {
+      position: relative;
+      font-size: max(8px, calc(9.5 * var(--n)));
+      min-width: 16em;
+    }
+
+    .idx-line,
+    .idx-cut {
+      display: block;
+      transition: opacity .45s ease, transform .45s ease;
+    }
+
+    .idx-cut {
+      position: absolute;
+      left: 0;
+      top: 0;
+      opacity: 0;
+      transform: translateY(8px);
+    }
+
+    .hero.detail .idx-line {
+      opacity: 0;
+      transform: translateY(-8px);
+    }
+
+    .hero.detail .idx-cut {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .scroll-hint {
+      position: absolute;
+      left: 50%;
+      bottom: calc(59 * var(--n));
+      transform: translateX(-50%);
+      display: flex;
+      align-items: center;
+      gap: calc(14 * var(--n));
+      white-space: nowrap;
+      z-index: 400;
+      pointer-events: none;
+      transition: opacity .45s ease;
+    }
+
+    .hero.detail .scroll-hint {
+      opacity: 0;
+    }
+
+    .scroll-hint svg {
+      width: max(8px, calc(11 * var(--n)));
+      height: auto;
+      display: block;
+      flex-shrink: 0;
+    }
+
+    .scroll-hint-text {
+      font-size: max(8px, calc(9.5 * var(--n)));
+    }
+
+    /* Stage */
+    .stage {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      width: calc(1440 * var(--u));
+      height: calc(900 * var(--u));
+      transform: translate(-50%, -50%);
+      touch-action: none;
+      cursor: grab;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+
+    .stage.dragging {
+      cursor: grabbing;
+    }
+
+    .hero.detail .stage {
+      cursor: default;
+    }
+
+    .ghost {
+      position: absolute;
+      left: 0;
+      width: 100%;
+      top: calc(109 * var(--u));
+      text-align: center;
+      font-size: calc(295 * var(--u));
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1;
+      color: var(--ghost);
+      pointer-events: none;
+      user-select: none;
+      -webkit-user-select: none;
+      margin: 0;
+    }
+
+    .ghost.long {
+      font-size: calc(184 * var(--u));
+      top: calc(158 * var(--u));
+      letter-spacing: -0.01em;
+    }
+
+    .shadow {
+      position: absolute;
+      left: calc(370 * var(--u));
+      top: calc(690 * var(--u));
+      width: calc(700 * var(--u));
+      height: calc(48 * var(--u));
+      border-radius: 50%;
+      background: radial-gradient(ellipse at center, rgba(110,85,60,.16) 0%, rgba(110,85,60,.07) 55%, transparent 100%);
+      filter: blur(calc(3 * var(--u)));
+      pointer-events: none;
+      transform-origin: center center;
+      will-change: transform;
+    }
+
+    .dots {
+      position: absolute;
+      left: 50%;
+      top: calc(752 * var(--u));
+      transform: translate(-50%, -50%);
+      display: flex;
+      align-items: center;
+      gap: calc(21 * var(--u));
+      pointer-events: none;
+      z-index: 200;
+    }
+
+    .dot {
+      width: max(6px, calc(9 * var(--u)));
+      height: max(6px, calc(9 * var(--u)));
+      border-radius: 50%;
+      background: var(--dot);
+      transition: background-color .5s ease;
+    }
+
+    .dot.active {
+      background: var(--ink);
+    }
+
+    /* Ring items */
+    .item {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: calc(510 * var(--u));
+      height: calc(510 * var(--u));
+      margin-left: calc(-255 * var(--u));
+      margin-top: calc(-255 * var(--u));
+      transform-origin: center center;
+      cursor: pointer;
+      outline: none;
+      will-change: transform, opacity;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .item:focus-visible {
+      outline: none;
+      filter: drop-shadow(0 0 12px rgba(56, 47, 41, 0.22));
+    }
+
+    .art,
+    .art2 {
+      position: absolute;
+      inset: 0;
+      background-size: contain;
+      background-position: center;
+      background-repeat: no-repeat;
+      filter: url(#clean);
+      pointer-events: none;
+    }
+
+    .art2 {
+      opacity: 0;
+    }
+
+    .art2.swap {
+      transition: opacity .35s ease;
+      opacity: 1;
+    }
+
+    /* Close button */
+    .close {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: max(34px, calc(44 * var(--u)));
+      height: max(34px, calc(44 * var(--u)));
+      border-radius: 50%;
+      border: 1px solid var(--line);
+      background: rgba(249,243,232,.7);
+      color: var(--ink);
+      display: grid;
+      place-items: center;
+      padding: 0;
+      cursor: pointer;
+      z-index: 300;
+      opacity: 0;
+      pointer-events: none;
+      transform: translate(-50%, -50%) scale(.6);
+      transition: opacity .25s ease, transform .3s ease, border-color .2s ease;
+    }
+
+    .close svg {
+      width: 36%;
+      height: 36%;
+      display: block;
+    }
+
+    .close:hover {
+      border-color: var(--ink);
+    }
+
+    .hero.detail .close {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translate(-50%, -50%) scale(1);
+      transition: opacity .35s ease .25s, transform .45s cubic-bezier(.22,1,.36,1) .25s, border-color .2s ease;
+    }
+
+    /* Product panel */
+    .panel {
+      position: absolute;
+      left: calc(905 * var(--u));
+      top: calc(368 * var(--u));
+      width: calc(400 * var(--u));
+      z-index: 250;
+      pointer-events: none;
+    }
+
+    .hero.detail .panel {
+      pointer-events: auto;
+    }
+
+    .panel > * {
+      opacity: 0;
+      transform: translateY(calc(18 * var(--u)));
+      transition: opacity .28s ease, transform .35s ease;
+    }
+
+    .hero.detail .panel > * {
+      opacity: 1;
+      transform: none;
+      transition: opacity .55s ease, transform .7s cubic-bezier(.22,1,.36,1);
+    }
+
+    .hero.detail .panel > :nth-child(1) { transition-delay: 0s; }
+    .hero.detail .panel > :nth-child(2) { transition-delay: .06s; }
+    .hero.detail .panel > :nth-child(3) { transition-delay: .12s; }
+    .hero.detail .panel > :nth-child(4) { transition-delay: .18s; }
+    .hero.detail .panel > :nth-child(5) { transition-delay: .24s; }
+
+    .p-cat {
+      font-size: max(8px, calc(9.5 * var(--u)));
+      color: var(--muted);
+      margin: 0;
+    }
+
+    .p-title {
+      font-size: calc(34 * var(--u));
+      font-weight: 500;
+      letter-spacing: -0.025em;
+      line-height: 1.1;
+      color: var(--ink);
+      margin: calc(12 * var(--u)) 0 calc(14 * var(--u));
+    }
+
+    .p-desc {
+      font-size: max(12px, calc(14 * var(--u)));
+      line-height: 1.6;
+      color: var(--muted);
+      max-width: 30em;
+      margin: 0;
+    }
+
+    .swatches {
+      display: flex;
+      align-items: center;
+      gap: calc(12 * var(--u));
+      margin: calc(26 * var(--u)) 0 calc(30 * var(--u));
+    }
+
+    .sw {
+      position: relative;
+      width: max(18px, calc(24 * var(--u)));
+      height: max(18px, calc(24 * var(--u)));
+      border-radius: 50%;
+      border: none;
+      padding: 0;
+      cursor: pointer;
+      outline: none;
+      background: var(--sw);
+    }
+
+    .sw:focus-visible {
+      outline: 2px solid var(--ink);
+      outline-offset: 6px;
+    }
+
+    .sw::after {
+      content: "";
+      position: absolute;
+      inset: calc(-5 * var(--u));
+      border-radius: 50%;
+      border: 1px solid var(--ink);
+      opacity: 0;
+      transform: scale(.8);
+      transition: transform .3s ease, opacity .3s ease;
+      pointer-events: none;
+    }
+
+    .sw[aria-checked="true"]::after {
+      opacity: .7;
+      transform: scale(1);
+    }
+
+    .add-btn {
+      font-family: inherit;
+      font-size: max(8px, calc(9.5 * var(--u)));
+      color: var(--ink);
+      background: none;
+      border: none;
+      border-bottom: 1px solid var(--ink);
+      padding: 0 0 4px 0;
+      cursor: pointer;
+      transition: opacity .2s ease;
+    }
+
+    .add-btn:hover {
+      opacity: .65;
+    }
+
+    .close:focus-visible {
+      outline: none;
+      border-color: var(--ink);
+      box-shadow: 0 0 0 1px var(--ink);
+    }
+
+    .add-btn:focus-visible,
+    .bag:focus-visible,
+    .logo:focus-visible,
+    .nav-link:focus-visible {
+      outline: 2px solid var(--ink);
+      outline-offset: 4px;
+    }
+
+    /* Flying order copy */
+    .fly {
+      position: fixed;
+      z-index: 1000;
+      pointer-events: none;
+      background-size: contain;
+      background-position: center;
+      background-repeat: no-repeat;
+      transform-origin: center center;
+      will-change: transform, opacity;
+    }
+
+    /* Portrait Phone */
+    @media (max-width: 820px) and (min-height: 521px) {
+      :root {
+        --u: min(calc(100vw / 600), calc(100vh / 1100));
+      }
+
+      .tagline,
+      .lbl-left,
+      .lbl-right,
+      .lbl-vert,
+      .nav-link,
+      .scroll-hint-text {
+        display: none;
+      }
+
+      .logo {
+        left: 20px;
+        top: 22px;
+        font-size: 24px;
+      }
+
+      .nav {
+        right: 20px;
+        top: 18px;
+      }
+
+      .stage {
+        top: 45%;
+      }
+
+      .ghost {
+        font-size: calc(250 * var(--u));
+        top: calc(150 * var(--u));
+      }
+
+      .ghost.long {
+        font-size: calc(114 * var(--u));
+        top: calc(210 * var(--u));
+      }
+
+      .col-rail {
+        left: 20px;
+        right: 20px;
+        top: 66px;
+        transform: none;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 6px;
+        border-bottom: 1px solid var(--line);
+        padding-bottom: 4px;
+      }
+
+      .col-btn {
+        min-height: 44px;
+        padding: 8px 2px;
+        font-size: 9px;
+        letter-spacing: .16em;
+        gap: 0;
+        position: relative;
+      }
+
+      .col-btn.active::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: -5px;
+        height: 1.5px;
+        background: var(--ink);
+      }
+
+      .col-dash {
+        display: none;
+      }
+
+      .index {
+        left: 20px;
+        bottom: 26px;
+      }
+
+      .num-wrap {
+        font-size: 34px;
+      }
+
+      .bar {
+        height: 22px;
+        margin: 0 12px;
+      }
+
+      .scroll-hint {
+        left: auto;
+        right: 20px;
+        bottom: 34px;
+        transform: none;
+      }
+
+      .panel {
+        left: calc(50% - 270 * var(--u));
+        top: calc(585 * var(--u));
+        width: calc(540 * var(--u));
+      }
+
+      .p-cat,
+      .add-btn {
+        font-size: 9px;
+      }
+
+      .p-title {
+        font-size: 24px;
+        margin: 8px 0 10px;
+      }
+
+      .p-desc {
+        font-size: 13px;
+        line-height: 1.5;
+      }
+
+      .swatches {
+        gap: 12px;
+        margin: 12px 0 14px;
+      }
+    }
+
+    /* Landscape Phone */
+    @media (max-width: 820px) and (max-height: 520px) {
+      :root {
+        --u: min(calc(100vw / 1440), calc(100vh / 900));
+        --n: calc(100vw / 1000);
+      }
+
+      .stage {
+        top: 50%;
+      }
+
+      .panel {
+        left: calc(905 * var(--u));
+        top: calc(330 * var(--u));
+        width: calc(430 * var(--u));
+      }
+
+      .p-title {
+        font-size: 20px;
+      }
+
+      .p-desc {
+        font-size: 11px;
+      }
+    }
+
+    @media (max-height: 520px) {
+      .lbl-vert {
+        display: none;
+      }
+    }
+
+    /* Order Product Page */
+    .order-page {
+      position: fixed;
+      inset: 0;
+      z-index: 600;
+      background: var(--bg);
+      color: var(--ink);
+      overflow-y: auto;
+      overflow-x: hidden;
+      opacity: 0;
+      transform: translateY(16px);
+      pointer-events: none;
+      transition: opacity .34s ease, transform .42s cubic-bezier(.22,1,.36,1);
+    }
+
+    .order-page.open {
+      opacity: 1;
+      transform: none;
+      pointer-events: auto;
+    }
+
+    .sw[hidden],
+    .order-page[hidden],
+    .ord-grid[hidden],
+    .ord-receipt[hidden],
+    .ord-empty[hidden],
+    .ord-clear-btn[hidden],
+    .ord-footer-link[hidden] {
+      display: none !important;
+    }
+
+    .ord-header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      gap: 24px;
+      padding: 24px 46px;
+      background: rgba(249, 243, 232, .94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .ord-brand {
+      justify-self: start;
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: -0.035em;
+      line-height: 1;
+      color: var(--ink);
+      background: none;
+      border: none;
+      padding: 0;
+      cursor: pointer;
+      font-family: inherit;
+      white-space: nowrap;
+    }
+
+    .ord-brand sup {
+      font-size: .5em;
+      font-weight: 500;
+      vertical-align: .9em;
+      margin-left: .04em;
+    }
+
+    .ord-kicker {
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: .32em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 0;
+      white-space: nowrap;
+    }
+
+    .ord-actions {
+      justify-self: end;
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .ord-back-btn {
+      font-family: inherit;
+      font-size: 9.5px;
+      font-weight: 500;
+      letter-spacing: .3em;
+      text-transform: uppercase;
+      color: var(--ink);
+      background: none;
+      border: none;
+      padding: 6px 0;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: opacity .2s ease;
+    }
+
+    .ord-back-btn:hover {
+      opacity: .6;
+    }
+
+    .ord-close {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: 1px solid var(--line);
+      background: transparent;
+      color: var(--ink);
+      display: grid;
+      place-items: center;
+      padding: 0;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: border-color .2s ease;
+    }
+
+    .ord-close:hover {
+      border-color: var(--ink);
+    }
+
+    .ord-close svg {
+      width: 14px;
+      height: 14px;
+      display: block;
+    }
+
+    .ord-wrap {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 52px 46px 88px;
+    }
+
+    .ord-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.45fr) minmax(320px, 1fr);
+      gap: 64px;
+      align-items: start;
+    }
+
+    .ord-section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .ord-heading {
+      font-size: 30px;
+      font-weight: 500;
+      letter-spacing: -0.025em;
+      line-height: 1.15;
+      margin: 10px 0 0;
+      color: var(--ink);
+    }
+
+    .ord-clear-btn {
+      font-family: inherit;
+      font-size: 9.5px;
+      font-weight: 500;
+      letter-spacing: .28em;
+      text-transform: uppercase;
+      color: var(--muted);
+      background: none;
+      border: none;
+      padding: 4px 0;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: color .2s ease;
+    }
+
+    .ord-clear-btn:hover {
+      color: var(--ink);
+    }
+
+    .ord-empty {
+      padding: 64px 0 40px;
+    }
+
+    .ord-empty-title {
+      font-size: 22px;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      margin: 0 0 10px;
+      color: var(--ink);
+    }
+
+    .ord-empty-text {
+      font-size: 14px;
+      line-height: 1.6;
+      color: var(--muted);
+      max-width: 34em;
+      margin: 0 0 28px;
+    }
+
+    .ord-link-btn {
+      font-family: inherit;
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: .3em;
+      text-transform: uppercase;
+      color: var(--ink);
+      background: none;
+      border: none;
+      border-bottom: 1px solid var(--ink);
+      padding: 0 0 5px 0;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: opacity .2s ease;
+    }
+
+    .ord-link-btn:hover {
+      opacity: .65;
+    }
+
+    .ord-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .ord-row {
+      display: grid;
+      grid-template-columns: 78px minmax(0, 1fr) auto;
+      gap: 24px;
+      align-items: center;
+      padding: 24px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .ord-thumb {
+      width: 78px;
+      height: 92px;
+      background-size: contain;
+      background-position: center;
+      background-repeat: no-repeat;
+      flex-shrink: 0;
+    }
+
+    .ord-info-cat {
+      font-size: 9.5px;
+      font-weight: 500;
+      letter-spacing: .28em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 0 0 6px;
+    }
+
+    .ord-info-title {
+      font-size: 18px;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+      color: var(--ink);
+      margin: 0 0 8px;
+    }
+
+    .ord-info-meta {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 13px;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    .ord-cut-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      display: inline-block;
+      flex-shrink: 0;
+    }
+
+    .ord-row-right {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 10px;
+    }
+
+    .ord-stepper {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .ord-step-btn {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: 1px solid var(--line);
+      background: transparent;
+      color: var(--ink);
+      font-size: 16px;
+      line-height: 1;
+      display: grid;
+      place-items: center;
+      padding: 0;
+      cursor: pointer;
+      transition: border-color .2s ease;
+    }
+
+    .ord-step-btn:hover {
+      border-color: var(--ink);
+    }
+
+    .ord-qty {
+      min-width: 24px;
+      text-align: center;
+      font-size: 14px;
+      font-weight: 500;
+      font-variant-numeric: tabular-nums;
+      color: var(--ink);
+    }
+
+    .ord-row-sub {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      font-size: 12px;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .ord-remove-btn {
+      font-family: inherit;
+      font-size: 9px;
+      font-weight: 500;
+      letter-spacing: .26em;
+      text-transform: uppercase;
+      color: var(--muted);
+      background: none;
+      border: none;
+      padding: 2px 0;
+      cursor: pointer;
+      transition: color .2s ease;
+    }
+
+    .ord-remove-btn:hover {
+      color: var(--ink);
+    }
+
+    .ord-footer-link {
+      margin-top: 28px;
+    }
+
+    /* Right Summary & Dispatch Form */
+    .ord-summary {
+      position: sticky;
+      top: 108px;
+      padding-top: 24px;
+      border-top: 1px solid var(--ink);
+    }
+
+    .ord-totals {
+      margin: 22px 0 28px;
+      border-top: 1px solid var(--line);
+    }
+
+    .ord-total-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 13px;
+    }
+
+    .ord-total-label {
+      color: var(--muted);
+    }
+
+    .ord-total-val {
+      color: var(--ink);
+      font-weight: 500;
+      font-variant-numeric: tabular-nums;
+      text-align: right;
+    }
+
+    .ord-form {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .ord-field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .ord-field label {
+      font-size: 9.5px;
+      font-weight: 500;
+      letter-spacing: .28em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .ord-field input,
+    .ord-field textarea {
+      width: 100%;
+      font-family: inherit;
+      font-size: 14px;
+      color: var(--ink);
+      background: transparent;
+      border: none;
+      border-bottom: 1px solid var(--line);
+      padding: 8px 0;
+      outline: none;
+      border-radius: 0;
+      transition: border-color .2s ease;
+    }
+
+    .ord-field textarea {
+      resize: vertical;
+      min-height: 54px;
+    }
+
+    .ord-field input:focus,
+    .ord-field textarea:focus {
+      border-bottom-color: var(--ink);
+    }
+
+    .ord-field input::placeholder,
+    .ord-field textarea::placeholder {
+      color: #a99e92;
+    }
+
+    .ord-error {
+      font-size: 12.5px;
+      color: #9e3b24;
+      margin: 0;
+      min-height: 18px;
+    }
+
+    .ord-submit-btn {
+      width: 100%;
+      font-family: inherit;
+      font-size: 10.5px;
+      font-weight: 500;
+      letter-spacing: .32em;
+      text-transform: uppercase;
+      background: var(--ink);
+      color: var(--bg);
+      border: 1px solid var(--ink);
+      padding: 16px 24px;
+      cursor: pointer;
+      transition: opacity .2s ease;
+    }
+
+    .ord-submit-btn:hover {
+      opacity: .88;
+    }
+
+    /* Confirmation Receipt */
+    .ord-receipt {
+      max-width: 680px;
+      margin: 24px auto 0;
+      padding-top: 28px;
+      border-top: 1px solid var(--ink);
+    }
+
+    .ord-receipt-meta {
+      font-size: 14px;
+      line-height: 1.65;
+      color: var(--muted);
+      margin: 14px 0 28px;
+    }
+
+    .ord-receipt-lines {
+      list-style: none;
+      margin: 0 0 32px;
+      padding: 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .ord-receipt-line {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 13px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 14px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .ord-brand:focus-visible,
+    .ord-back-btn:focus-visible,
+    .ord-close:focus-visible,
+    .ord-clear-btn:focus-visible,
+    .ord-link-btn:focus-visible,
+    .ord-step-btn:focus-visible,
+    .ord-remove-btn:focus-visible,
+    .ord-submit-btn:focus-visible {
+      outline: 2px solid var(--ink);
+      outline-offset: 4px;
+    }
+
+    @media (max-width: 820px) {
+      .ord-header {
+        grid-template-columns: auto 1fr auto;
+        padding: 18px 20px;
+        gap: 12px;
+      }
+
+      .ord-header .ord-kicker {
+        text-align: center;
+        font-size: 9px;
+      }
+
+      .ord-back-btn {
+        display: none;
+      }
+
+      .ord-close {
+        width: 44px;
+        height: 44px;
+      }
+
+      .ord-wrap {
+        padding: 28px 20px 64px;
+      }
+
+      .ord-grid {
+        grid-template-columns: 1fr;
+        gap: 44px;
+      }
+
+      .ord-heading {
+        font-size: 24px;
+      }
+
+      .ord-row {
+        grid-template-columns: 62px minmax(0, 1fr);
+        gap: 16px;
+      }
+
+      .ord-thumb {
+        width: 62px;
+        height: 76px;
+      }
+
+      .ord-row-right {
+        grid-column: 1 / -1;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .ord-step-btn {
+        width: 40px;
+        height: 40px;
+      }
+
+      .ord-summary {
+        position: static;
+      }
+    }
+
+    /* Reduced Motion */
+    @media (prefers-reduced-motion: reduce) {
+      .panel > *,
+      .idx-line,
+      .idx-cut,
+      .dot,
+      .shadow,
+      .art2,
+      .close,
+      .badge,
+      .sw::after,
+      .scroll-hint,
+      .order-page {
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute;pointer-events:none" aria-hidden="true">
+    <defs>
+      <filter id="clean" color-interpolation-filters="sRGB">
+        <feComponentTransfer>
+          <feFuncA type="linear" slope="1.1" intercept="-0.1" />
+        </feComponentTransfer>
+      </filter>
+    </defs>
+  </svg>
+
+  <main class="hero" id="hero" data-collection="pasta-400g">
+    <a class="logo" href="https://www.arminmacaron.af/" target="_blank" rel="noopener noreferrer" data-rv="0">ARMIN<sup>°</sup></a>
+
+    <p class="tagline caps" data-rv="1">PURE WHEAT PASTA &amp; MACARONI<br />ZERO ADDITIVES</p>
+
+    <nav class="nav" aria-label="Primary" data-rv="2">
+      <a class="nav-link caps" href="https://www.arminmacaron.af/products" target="_blank" rel="noopener noreferrer">PRODUCTS</a>
+      <button class="bag" id="bagBtn" type="button" aria-label="Order bag, 0 items">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M3.5 5.5h9l-.7 8h-7.6z" />
+          <path d="M5.8 5.5V4.4a2.2 2.2 0 0 1 4.4 0v1.1" />
+        </svg>
+        <span class="badge" id="bagBadge" aria-hidden="true">0</span>
+      </button>
+    </nav>
+
+    <p class="lbl-left caps" id="lblLeft" data-rv="3">01 / 04 — 400G PASTA</p>
+    <p class="lbl-right caps" id="lblRight" data-rv="4">400G RETAIL PACKS<br />MAZAR-I-SHARIF</p>
+    <p class="lbl-vert caps" id="lblVert" data-rv="5">CRAFTED FROM SELECTED GOLDEN WHEAT</p>
+
+    <nav class="col-rail" id="colRail" aria-label="Pasta Collections" data-rv="5">
+      <button class="col-btn active" type="button" data-col="0" aria-current="true" aria-label="400g Pasta Collection">
+        <span>400G</span><span class="col-dash" aria-hidden="true"></span>
+      </button>
+      <button class="col-btn" type="button" data-col="1" aria-label="Spaghetti Collection">
+        <span>SPAGHETTI</span><span class="col-dash" aria-hidden="true"></span>
+      </button>
+      <button class="col-btn" type="button" data-col="2" aria-label="5kg Pasta Collection">
+        <span>5KG</span><span class="col-dash" aria-hidden="true"></span>
+      </button>
+      <button class="col-btn" type="button" data-col="3" aria-label="20kg Bulk Collection">
+        <span>20KG</span><span class="col-dash" aria-hidden="true"></span>
+      </button>
+    </nav>
+
+    <div class="stage" id="stage" data-testid="ring-stage">
+      <div class="ghost" id="ghostWord" aria-hidden="true" data-rv="6">PASTA</div>
+      <div class="shadow" id="shadow" aria-hidden="true" data-rv="7"></div>
+      <div class="dots" id="dots" aria-hidden="true" data-rv="8">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+
+      <div id="ringItems"></div>
+
+      <button class="close" id="closeBtn" type="button" aria-label="Close">
+        <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" aria-hidden="true">
+          <path d="M1.5 1.5l9 9M10.5 1.5l-9 9" />
+        </svg>
+      </button>
+
+      <section class="panel" id="panel" aria-live="polite">
+        <p class="p-cat caps" id="pCat"></p>
+        <h2 class="p-title" id="pTitle"></h2>
+        <p class="p-desc" id="pDesc"></p>
+        <div class="swatches" id="swatches" role="radiogroup" aria-label="Pasta Cut">
+          <button class="sw" type="button" role="radio" aria-checked="true" aria-label="Shells" data-cut="0" style="--sw:#F4C467"></button>
+          <button class="sw" type="button" role="radio" aria-checked="false" aria-label="Fusilli" data-cut="1" style="--sw:#E38B6B"></button>
+          <button class="sw" type="button" role="radio" aria-checked="false" aria-label="Cavatappi" data-cut="2" style="--sw:#B9C496"></button>
+          <button class="sw" type="button" role="radio" aria-checked="false" aria-label="Elbow" data-cut="3" style="--sw:#E8D3B0"></button>
+        </div>
+        <button class="add-btn caps" id="addBtn" type="button">ADD TO ORDER →</button>
+      </section>
+    </div>
+
+    <div class="index" id="indexEl" data-rv="9">
+      <div class="num-wrap"><span class="num" id="idxNum">01</span></div>
+      <div class="bar" aria-hidden="true"></div>
+      <div class="idx-labels caps">
+        <span class="idx-line"><span id="idxLineTop">ARMIN 400G</span><br />LINE</span>
+        <span class="idx-cut" aria-hidden="true">SELECT<br />A CUT</span>
+      </div>
+    </div>
+
+    <div class="scroll-hint" data-rv="10" aria-hidden="true">
+      <svg viewBox="0 0 11 18" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M5.5 2v14M2 5.5 5.5 2 9 5.5M2 12.5 5.5 16 9 12.5" />
+      </svg>
+      <span class="scroll-hint-text caps">SCROLL FOR COLLECTIONS · SWIPE FOR BRANDS</span>
+    </div>
+  </main>
+
+  <section class="order-page" id="orderPage" role="dialog" aria-modal="true" aria-labelledby="ordHeading" hidden>
+    <header class="ord-header">
+      <button class="ord-brand" id="ordBrandBtn" type="button" aria-label="Return to ARMIN collection">ARMIN<sup>°</sup></button>
+      <p class="ord-kicker">ORDER PRODUCTS</p>
+      <div class="ord-actions">
+        <button class="ord-back-btn" id="ordBackBtn" type="button">← COLLECTION</button>
+        <button class="ord-close" id="ordCloseBtn" type="button" aria-label="Close order page">
+          <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" aria-hidden="true">
+            <path d="M1.5 1.5l9 9M10.5 1.5l-9 9" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="ord-wrap">
+      <div class="ord-grid" id="ordGrid">
+        <div>
+          <div class="ord-section-head">
+            <div>
+              <p class="ord-kicker">SELECTED LINES</p>
+              <h1 class="ord-heading" id="ordHeading">Your Order</h1>
+            </div>
+            <button class="ord-clear-btn" id="ordClearBtn" type="button" hidden>CLEAR ALL</button>
+          </div>
+
+          <div class="ord-empty" id="ordEmpty">
+            <h2 class="ord-empty-title">No products added yet.</h2>
+            <p class="ord-empty-text">Click any macaroni pack on the rotating collection ring, select your preferred pasta cut, and press Add to Order to build your list here.</p>
+            <button class="ord-link-btn" id="ordExploreBtn" type="button">EXPLORE COLLECTION →</button>
+          </div>
+
+          <ul class="ord-list" id="ordList" aria-label="Ordered products"></ul>
+
+          <div class="ord-footer-link" id="ordContinueWrap" hidden>
+            <button class="ord-link-btn" id="ordContinueBtn" type="button">← ADD MORE PRODUCTS</button>
+          </div>
+        </div>
+
+        <aside class="ord-summary" id="ordSummary" aria-label="Order summary and dispatch details">
+          <p class="ord-kicker">DISPATCH REQUEST</p>
+          <h2 class="ord-heading">Order Summary</h2>
+
+          <div class="ord-totals">
+            <div class="ord-total-row">
+              <span class="ord-total-label">Distinct Products</span>
+              <span class="ord-total-val" id="ordLinesVal">0</span>
+            </div>
+            <div class="ord-total-row">
+              <span class="ord-total-label">Total Packs</span>
+              <span class="ord-total-val" id="ordPacksVal">0</span>
+            </div>
+            <div class="ord-total-row">
+              <span class="ord-total-label">Total Net Weight</span>
+              <span class="ord-total-val" id="ordWeightVal">0 kg</span>
+            </div>
+            <div class="ord-total-row">
+              <span class="ord-total-label">Origin Facility</span>
+              <span class="ord-total-val">Mazar-i-Sharif</span>
+            </div>
+          </div>
+
+          <form class="ord-form" id="ordForm" novalidate>
+            <div class="ord-field">
+              <label for="ordName">Full Name or Business</label>
+              <input id="ordName" name="customerName" type="text" autocomplete="name" placeholder="e.g. Balkh Wholesale Market" required />
+            </div>
+            <div class="ord-field">
+              <label for="ordPhone">Phone Number</label>
+              <input id="ordPhone" name="phone" type="tel" autocomplete="tel" placeholder="+93 700 000 000" required />
+            </div>
+            <div class="ord-field">
+              <label for="ordAddress">City &amp; Delivery Address</label>
+              <input id="ordAddress" name="address" type="text" autocomplete="street-address" placeholder="Mazar-i-Sharif, District 2" required />
+            </div>
+            <div class="ord-field">
+              <label for="ordNotes">Order Notes (Optional)</label>
+              <textarea id="ordNotes" name="notes" placeholder="Carton preferences or delivery schedule"></textarea>
+            </div>
+            <p class="ord-error" id="ordError" role="alert"></p>
+            <button class="ord-submit-btn" id="ordSubmitBtn" type="submit">PLACE ORDER →</button>
+          </form>
+        </aside>
+      </div>
+
+      <div class="ord-receipt" id="ordReceipt" hidden>
+        <p class="ord-kicker" id="ordReceiptRef">ORDER CONFIRMED</p>
+        <h2 class="ord-heading" id="ordReceiptTitle"></h2>
+        <p class="ord-receipt-meta" id="ordReceiptMeta"></p>
+        <ul class="ord-receipt-lines" id="ordReceiptLines"></ul>
+        <button class="ord-link-btn" id="ordDoneBtn" type="button">RETURN TO COLLECTION →</button>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    (() => {
+      const CX = 718;
+      const CY = 418;
+      const R = 411;
+      const DROP = 110;
+      const S0 = 0.97;
+      const TILT = 9;
+      const N = 6;
+      const STEP = (Math.PI * 2) / N;
+      const OMEGA = STEP / 4.2;
+      const DETAIL_MS = 560;
+
+      const CUT_COLORS = ['#F4C467', '#E38B6B', '#B9C496', '#E8D3B0'];
+      const CUT_FILTERS = [
+        'url(#clean)',
+        'url(#clean) saturate(1.12) contrast(1.03) brightness(0.98)',
+        'url(#clean) saturate(0.88) brightness(1.02) contrast(0.98)',
+        'url(#clean) sepia(0.14) brightness(1.03) contrast(0.97)'
+      ];
+
+      const ARMIN_400G_VARIANTS = [
+        {
+          label: 'Shells',
+          src: '/assets/aistudio/Shells_995032f8.png',
+          cssVar: 'var(--prod-0-shells)',
+          desc: 'Selected golden durum wheat shells with zero chemical additives—curved ridges hold rich sauces and soups effortlessly.'
+        },
+        {
+          label: 'Fusilli',
+          src: '/assets/aistudio/fusilli_7b0c0ab0.png',
+          cssVar: 'var(--prod-0-fusilli)',
+          desc: 'Pure additive-free durum wheat spiral fusilli—springy twists crafted for baked dishes, hearty sauces, and family meals.'
+        },
+        {
+          label: 'Cavatappi',
+          src: '/assets/aistudio/Cavatappi_13554b90.png',
+          cssVar: 'var(--prod-0-cavatappi)',
+          desc: 'Hollow corkscrew cavatappi made from 100% natural durum wheat semolina—firm bite and authentic taste with zero preservatives.'
+        }
+      ];
+
+      const ASSU_400G_VARIANTS = [
+        {
+          label: 'Shells',
+          src: '/assets/aistudio/ASSU_Shells_PASTA_8f4ac428.png',
+          cssVar: 'var(--assu-shells)',
+          desc: 'Best Quality 400g ASSU Pasta shells by Armin—HACCP-certified natural golden wheat shells shaped to hold rich sauces and hearty soups.'
+        },
+        {
+          label: 'Fusilli',
+          src: '/assets/aistudio/ASSU_fusilli_PASTA_7af1abe8.png',
+          cssVar: 'var(--assu-fusilli)',
+          desc: 'Best Quality 400g ASSU Pasta fusilli by Armin—springy golden wheat spirals crafted for firm texture in baked dishes and everyday family meals.'
+        },
+        {
+          label: 'Cavatappi',
+          src: '/assets/aistudio/ASSU_Cavatappi_PASTA_f3f098c4.png',
+          cssVar: 'var(--assu-cavatappi)',
+          desc: 'Best Quality 400g ASSU Pasta cavatappi by Armin—hollow ridged corkscrew pasta made from pure natural wheat with zero additives.'
+        }
+      ];
+
+      const AYSAN_400G_VARIANTS = [
+        {
+          label: 'Shells',
+          src: '/assets/aistudio/AYSAN_Shells_Pasta_aa55c938.png',
+          cssVar: 'var(--aysan-shells)',
+          desc: 'Best Quality 400g Aysan Macaron shells by Armin Food Company—10-minute cooking golden wheat shells shaped to hold rich sauces and hearty stews.'
+        },
+        {
+          label: 'Fusilli',
+          src: '/assets/aistudio/AYSAN_fusilli_Pasta_2c11b959.png',
+          cssVar: 'var(--aysan-fusilli)',
+          desc: 'Best Quality 400g Aysan Macaron fusilli by Armin Food Company—10-minute cooking springy golden spirals crafted for vibrant pasta salads and baked dishes.'
+        },
+        {
+          label: 'Cavatappi',
+          src: '/assets/aistudio/AYSAN_Cavatappi_Pasta_20f8e3ac.png',
+          cssVar: 'var(--aysan-cavatappi)',
+          desc: 'Best Quality 400g Aysan Macaron cavatappi by Armin Food Company—10-minute cooking hollow golden wheat corkscrews with firm al dente texture.'
+        }
+      ];
+
+      const AYSAN_TRICOLOR_400G_VARIANTS = [
+        {
+          label: 'Shells',
+          src: '/assets/aistudio/Tri-Color_Shell_Pasta_Package_d48db41e.png',
+          cssVar: 'var(--aysan-tri-shells)',
+          desc: 'Best Quality 400g Aysan Tri-Color shells by Armin Food Company—golden wheat, spinach, and tomato vegetable shells that cook in 10 minutes.'
+        },
+        {
+          label: 'Fusilli',
+          src: '/assets/aistudio/Tri-Color_Fusilli_Aysan_Pasta_Package_e84ae2ef.png',
+          cssVar: 'var(--aysan-tri-fusilli)',
+          desc: 'Best Quality 400g Aysan Tri-Color fusilli by Armin Food Company—10-minute cooking vibrant three-color spirals crafted for colorful salads and family dishes.'
+        },
+        {
+          label: 'Cavatappi',
+          src: '/assets/aistudio/Aysan_Tri-Color_Cavatappi_Pasta_Package_d017cd3d.png',
+          cssVar: 'var(--aysan-tri-cavatappi)',
+          desc: 'Best Quality 400g Aysan Tri-Color cavatappi by Armin Food Company—10-minute cooking hollow tri-color corkscrews blending wheat, spinach, and tomato notes.'
+        }
+      ];
+
+      const PASTA_400G_CUTS = [
+        {
+          label: 'Shells',
+          desc: 'Curved golden durum wheat shells with natural ridges that cradle sauces and broths in every spoonful.'
+        },
+        {
+          label: 'Fusilli',
+          desc: 'Springy spiral fusilli crafted from pure additive-free wheat flour for baked pasta and hearty family meals.'
+        },
+        {
+          label: 'Cavatappi',
+          desc: 'Hollow corkscrew cavatappi extruded for an al dente bite and clean natural wheat flavor with zero preservatives.'
+        }
+      ];
+
+      const SPAGHETTI_CUTS = [
+        {
+          label: 'No. 5 Classic',
+          desc: 'Traditional 1.7mm golden durum wheat spaghetti strands—firm, silky, and slow-dried for authentic everyday cooking.'
+        },
+        {
+          label: 'No. 3 Thin',
+          desc: 'Delicate thin durum spaghetti strands that cook rapidly and pair effortlessly with light tomato, herb, and oil sauces.'
+        },
+        {
+          label: 'No. 7 Thick',
+          desc: 'Hearty full-bodied durum spaghetti strands engineered to hold rich slow-simmered meat and vegetable sauces.'
+        }
+      ];
+
+      const BULK_5KG_CUTS = [
+        {
+          label: 'Shells',
+          desc: 'Catering-grade 5kg durum wheat shells offering uniform cooking times and firm structure across large kitchen batches.'
+        },
+        {
+          label: 'Fusilli',
+          desc: '5kg kitchen pack of spiral durum fusilli—retains springy bounce and flavor under high-volume foodservice prep.'
+        },
+        {
+          label: 'Cavatappi',
+          desc: '5kg pack of hollow corkscrew cavatappi crafted from 100% natural golden wheat flour with zero chemical additives.'
+        },
+        {
+          label: 'Elbow',
+          desc: 'Classic curved elbow macaroni in a heavy-duty 5kg family and restaurant pack built for traditional hearty dishes.'
+        }
+      ];
+
+      const BULK_20KG_CUTS = [
+        {
+          label: 'Shells Cut',
+          desc: '20kg stitched wholesale master sack of golden durum shells—packed directly at Shadian Industrial Park for distributors and caterers.'
+        },
+        {
+          label: 'Fusilli Cut',
+          desc: 'Commercial 20kg polypropylene sack of pure wheat spiral fusilli delivering reliable yield and consistent al dente quality.'
+        },
+        {
+          label: 'Cavatappi Cut',
+          desc: 'Wholesale 20kg sack of hollow corkscrew cavatappi milled from selected golden durum wheat with zero artificial additives.'
+        },
+        {
+          label: 'Elbow Cut',
+          desc: 'Heavy-duty 20kg export and hospitality sack of classic elbow macaroni designed for hotels, markets, and large-scale kitchens.'
+        }
+      ];
+
+      const COLLECTIONS = [
+        {
+          id: 'pasta-400g',
+          shortLabel: '400G',
+          ghost: 'PASTA',
+          ghostLong: false,
+          leftLabel: '01 / 04 — 400G PASTA',
+          rightLines: ['400G RETAIL PACKS', 'MAZAR-I-SHARIF'],
+          vertLabel: 'CRAFTED FROM SELECTED GOLDEN WHEAT',
+          items: [
+            {
+              name: 'Armin 400g Macaroni',
+              brand: 'ARMIN 400G',
+              cat: 'Armin Brand · 400g Pack',
+              src: '/assets/aistudio/Shells_995032f8.png',
+              cssVar: 'var(--prod-0-shells)',
+              unitWeightKg: 0.4,
+              weightLabel: '400g',
+              cut: 0,
+              variants: ARMIN_400G_VARIANTS
+            },
+            {
+              name: 'ASSU 400g Pasta',
+              brand: 'ASSU 400G',
+              cat: 'ASSU by Armin · Best Quality 400g',
+              src: '/assets/aistudio/ASSU_fusilli_PASTA_7af1abe8.png',
+              cssVar: 'var(--assu-fusilli)',
+              unitWeightKg: 0.4,
+              weightLabel: '400g',
+              cut: 1,
+              variants: ASSU_400G_VARIANTS
+            },
+            {
+              name: 'Armin Sharq 400g',
+              brand: 'ARMIN SHARQ',
+              cat: 'Armin Sharq · 400g Pack',
+              src: '/src/assets/images/prod-2.png',
+              cssVar: 'var(--prod-2)',
+              unitWeightKg: 0.4,
+              weightLabel: '400g',
+              cut: 2,
+              cuts: PASTA_400G_CUTS
+            },
+            {
+              name: 'Aysan 400g Macaron',
+              brand: 'AYSAN 400G',
+              cat: 'Aysan by Armin · 10 Min · 400g',
+              src: '/assets/aistudio/AYSAN_Cavatappi_Pasta_20f8e3ac.png',
+              cssVar: 'var(--aysan-cavatappi)',
+              unitWeightKg: 0.4,
+              weightLabel: '400g',
+              cut: 2,
+              variants: AYSAN_400G_VARIANTS
+            },
+            {
+              name: 'Aysan Tri-Color 400g Pasta',
+              brand: 'AYSAN TRI-COLOR',
+              cat: 'Aysan Tri-Color · 10 Min · 400g',
+              src: '/assets/aistudio/Tri-Color_Shell_Pasta_Package_d48db41e.png',
+              cssVar: 'var(--aysan-tri-shells)',
+              unitWeightKg: 0.4,
+              weightLabel: '400g',
+              cut: 0,
+              variants: AYSAN_TRICOLOR_400G_VARIANTS
+            },
+            {
+              name: 'Armin 400g Family',
+              brand: 'ARMIN 400G',
+              cat: 'Armin Brand · 400g Pack',
+              src: '/assets/aistudio/fusilli_7b0c0ab0.png',
+              cssVar: 'var(--prod-0-fusilli)',
+              unitWeightKg: 0.4,
+              weightLabel: '400g',
+              cut: 1,
+              variants: ARMIN_400G_VARIANTS
+            }
+          ]
+        },
+        {
+          id: 'spaghetti',
+          shortLabel: 'SPAGHETTI',
+          ghost: 'SPAGHETTI',
+          ghostLong: true,
+          leftLabel: '02 / 04 — SPAGHETTI',
+          rightLines: ['LONG DURUM STRANDS', '500G & 700G PACKS'],
+          vertLabel: 'SLOW-DRIED GOLDEN DURUM SPAGHETTI',
+          items: [
+            {
+              name: 'Armin Spaghetti 500g',
+              brand: 'ARMIN SPAGHETTI',
+              cat: 'Armin Brand · 500g Spaghetti',
+              src: '/assets/collections/spaghetti-armin.png',
+              cssVar: 'var(--spag-armin)',
+              unitWeightKg: 0.5,
+              weightLabel: '500g',
+              cut: 0,
+              cuts: SPAGHETTI_CUTS
+            },
+            {
+              name: 'Aso Spaghetti 500g',
+              brand: 'ASO SPAGHETTI',
+              cat: 'Aso Brand · 500g Spaghetti',
+              src: '/assets/collections/spaghetti-aso.png',
+              cssVar: 'var(--spag-aso)',
+              unitWeightKg: 0.5,
+              weightLabel: '500g',
+              cut: 0,
+              cuts: SPAGHETTI_CUTS
+            },
+            {
+              name: 'Armin Gold 700g',
+              brand: 'ARMIN GOLD',
+              cat: 'Armin Gold · 700g Spaghetti',
+              src: '/assets/collections/spaghetti-gold.png',
+              cssVar: 'var(--spag-gold)',
+              unitWeightKg: 0.7,
+              weightLabel: '700g',
+              cut: 0,
+              cuts: SPAGHETTI_CUTS
+            },
+            {
+              name: 'Armin Sharq Spaghetti',
+              brand: 'ARMIN SHARQ',
+              cat: 'Armin Sharq · 500g Spaghetti',
+              src: '/assets/collections/spaghetti-armin.png',
+              cssVar: 'var(--spag-armin)',
+              unitWeightKg: 0.5,
+              weightLabel: '500g',
+              cut: 1,
+              cuts: SPAGHETTI_CUTS
+            },
+            {
+              name: 'Aso Bronze Spaghetti',
+              brand: 'ASO BRONZE',
+              cat: 'Aso Bronze · 500g Spaghetti',
+              src: '/assets/collections/spaghetti-aso.png',
+              cssVar: 'var(--spag-aso)',
+              unitWeightKg: 0.5,
+              weightLabel: '500g',
+              cut: 2,
+              cuts: SPAGHETTI_CUTS
+            },
+            {
+              name: 'Armin Gold Reserve',
+              brand: 'ARMIN GOLD',
+              cat: 'Armin Gold · 700g Spaghetti',
+              src: '/assets/collections/spaghetti-gold.png',
+              cssVar: 'var(--spag-gold)',
+              unitWeightKg: 0.7,
+              weightLabel: '700g',
+              cut: 2,
+              cuts: SPAGHETTI_CUTS
+            }
+          ]
+        },
+        {
+          id: 'pasta-5kg',
+          shortLabel: '5KG',
+          ghost: '5KG',
+          ghostLong: false,
+          leftLabel: '03 / 04 — 5KG PASTA',
+          rightLines: ['5KG CATERING PACKS', 'FAMILY & KITCHEN'],
+          vertLabel: 'HIGH-GRADE BULK MACARONI FOR KITCHENS',
+          items: [
+            {
+              name: 'Armin 5kg Macaroni',
+              brand: 'ARMIN 5KG',
+              cat: 'Armin Brand · 5kg Bulk Pack',
+              src: '/assets/collections/pasta-5kg-armin.png',
+              cssVar: 'var(--bulk5-armin)',
+              unitWeightKg: 5.0,
+              weightLabel: '5kg',
+              cut: 0,
+              cuts: BULK_5KG_CUTS
+            },
+            {
+              name: 'Pahlawan 5kg Macaroni',
+              brand: 'PAHLAWAN 5KG',
+              cat: 'Pahlawan Brand · 5kg Bulk Pack',
+              src: '/src/assets/images/prod-3.png',
+              cssVar: 'var(--prod-3)',
+              unitWeightKg: 5.0,
+              weightLabel: '5kg',
+              cut: 3,
+              cuts: BULK_5KG_CUTS
+            },
+            {
+              name: 'Aso 5kg Bulk Macaroni',
+              brand: 'ASO 5KG',
+              cat: 'Aso Brand · 5kg Bulk Pack',
+              src: '/src/assets/images/prod-4.png',
+              cssVar: 'var(--prod-4)',
+              unitWeightKg: 5.0,
+              weightLabel: '5kg',
+              cut: 1,
+              cuts: BULK_5KG_CUTS
+            },
+            {
+              name: 'Armin Sharq 5kg',
+              brand: 'ARMIN SHARQ 5KG',
+              cat: 'Armin Sharq · 5kg Catering Pack',
+              src: '/src/assets/images/prod-2.png',
+              cssVar: 'var(--prod-2)',
+              unitWeightKg: 5.0,
+              weightLabel: '5kg',
+              cut: 2,
+              cuts: BULK_5KG_CUTS
+            },
+            {
+              name: 'Pahlawan Chef 5kg',
+              brand: 'PAHLAWAN CHEF',
+              cat: 'Pahlawan Chef · 5kg Bulk Pack',
+              src: '/src/assets/images/prod-3.png',
+              cssVar: 'var(--prod-3)',
+              unitWeightKg: 5.0,
+              weightLabel: '5kg',
+              cut: 0,
+              cuts: BULK_5KG_CUTS
+            },
+            {
+              name: 'Aso Kitchen 5kg',
+              brand: 'ASO KITCHEN',
+              cat: 'Aso Kitchen · 5kg Bulk Pack',
+              src: '/src/assets/images/prod-4.png',
+              cssVar: 'var(--prod-4)',
+              unitWeightKg: 5.0,
+              weightLabel: '5kg',
+              cut: 2,
+              cuts: BULK_5KG_CUTS
+            }
+          ]
+        },
+        {
+          id: 'bulk-20kg',
+          shortLabel: '20KG',
+          ghost: '20KG',
+          ghostLong: false,
+          leftLabel: '04 / 04 — 20KG BULK',
+          rightLines: ['20KG MASTER SACKS', 'WHOLESALE & EXPORT'],
+          vertLabel: 'COMMERCIAL GRADE DURUM WHEAT SACKS',
+          items: [
+            {
+              name: 'Armin 20kg Master Sack',
+              brand: 'ARMIN 20KG',
+              cat: 'Armin Food · 20kg Wholesale Sack',
+              src: '/assets/collections/bulk-20kg-armin.png',
+              cssVar: 'var(--bulk20-armin)',
+              unitWeightKg: 20.0,
+              weightLabel: '20kg',
+              cut: 0,
+              cuts: BULK_20KG_CUTS
+            },
+            {
+              name: 'Pahlawan 20kg Sack',
+              brand: 'PAHLAWAN 20KG',
+              cat: 'Pahlawan Brand · 20kg Heavy Sack',
+              src: '/assets/collections/bulk-20kg-pahlawan.png',
+              cssVar: 'var(--bulk20-pahlawan)',
+              unitWeightKg: 20.0,
+              weightLabel: '20kg',
+              cut: 3,
+              cuts: BULK_20KG_CUTS
+            },
+            {
+              name: 'Aso 20kg Wholesale',
+              brand: 'ASO 20KG',
+              cat: 'Aso Brand · 20kg Wholesale Sack',
+              src: '/assets/collections/bulk-20kg-aso.png',
+              cssVar: 'var(--bulk20-aso)',
+              unitWeightKg: 20.0,
+              weightLabel: '20kg',
+              cut: 1,
+              cuts: BULK_20KG_CUTS
+            },
+            {
+              name: 'Armin Sharq 20kg',
+              brand: 'ARMIN SHARQ 20KG',
+              cat: 'Armin Sharq · 20kg Master Sack',
+              src: '/assets/collections/bulk-20kg-pahlawan.png',
+              cssVar: 'var(--bulk20-pahlawan)',
+              unitWeightKg: 20.0,
+              weightLabel: '20kg',
+              cut: 2,
+              cuts: BULK_20KG_CUTS
+            },
+            {
+              name: 'Armin Export 20kg',
+              brand: 'ARMIN EXPORT',
+              cat: 'Armin Export · 20kg Durum Sack',
+              src: '/assets/collections/bulk-20kg-armin.png',
+              cssVar: 'var(--bulk20-armin)',
+              unitWeightKg: 20.0,
+              weightLabel: '20kg',
+              cut: 2,
+              cuts: BULK_20KG_CUTS
+            },
+            {
+              name: 'Pahlawan Hotel 20kg',
+              brand: 'PAHLAWAN HOTEL',
+              cat: 'Pahlawan Catering · 20kg Sack',
+              src: '/assets/collections/bulk-20kg-aso.png',
+              cssVar: 'var(--bulk20-aso)',
+              unitWeightKg: 20.0,
+              weightLabel: '20kg',
+              cut: 0,
+              cuts: BULK_20KG_CUTS
+            }
+          ]
+        }
+      ];
+
+      const hero = document.getElementById('hero');
+      const stage = document.getElementById('stage');
+      const ghostWord = document.getElementById('ghostWord');
+      const lblLeft = document.getElementById('lblLeft');
+      const lblRight = document.getElementById('lblRight');
+      const lblVert = document.getElementById('lblVert');
+      const colBtns = Array.from(document.querySelectorAll('.col-btn'));
+      const shadow = document.getElementById('shadow');
+      const dotsEl = document.getElementById('dots');
+      const dotEls = Array.from(dotsEl.querySelectorAll('.dot'));
+      const ringItemsEl = document.getElementById('ringItems');
+      const closeBtn = document.getElementById('closeBtn');
+      const pCat = document.getElementById('pCat');
+      const pTitle = document.getElementById('pTitle');
+      const pDesc = document.getElementById('pDesc');
+      const swatchBtns = Array.from(document.querySelectorAll('.sw'));
+      const addBtn = document.getElementById('addBtn');
+      const bagBtn = document.getElementById('bagBtn');
+      const bagBadge = document.getElementById('bagBadge');
+      const idxNum = document.getElementById('idxNum');
+      const idxLineTop = document.getElementById('idxLineTop');
+
+      const orderPage = document.getElementById('orderPage');
+      const ordBrandBtn = document.getElementById('ordBrandBtn');
+      const ordBackBtn = document.getElementById('ordBackBtn');
+      const ordCloseBtn = document.getElementById('ordCloseBtn');
+      const ordClearBtn = document.getElementById('ordClearBtn');
+      const ordEmpty = document.getElementById('ordEmpty');
+      const ordExploreBtn = document.getElementById('ordExploreBtn');
+      const ordList = document.getElementById('ordList');
+      const ordContinueWrap = document.getElementById('ordContinueWrap');
+      const ordContinueBtn = document.getElementById('ordContinueBtn');
+      const ordGrid = document.getElementById('ordGrid');
+      const ordLinesVal = document.getElementById('ordLinesVal');
+      const ordPacksVal = document.getElementById('ordPacksVal');
+      const ordWeightVal = document.getElementById('ordWeightVal');
+      const ordForm = document.getElementById('ordForm');
+      const ordName = document.getElementById('ordName');
+      const ordPhone = document.getElementById('ordPhone');
+      const ordAddress = document.getElementById('ordAddress');
+      const ordNotes = document.getElementById('ordNotes');
+      const ordError = document.getElementById('ordError');
+      const ordReceipt = document.getElementById('ordReceipt');
+      const ordReceiptRef = document.getElementById('ordReceiptRef');
+      const ordReceiptTitle = document.getElementById('ordReceiptTitle');
+      const ordReceiptMeta = document.getElementById('ordReceiptMeta');
+      const ordReceiptLines = document.getElementById('ordReceiptLines');
+      const ordDoneBtn = document.getElementById('ordDoneBtn');
+
+      const reducedQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+      const isReduced = () => reducedQuery.matches;
+      const skipIntro = new URLSearchParams(window.location.search).get('autostart') === '1';
+
+      const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
+      const lerp = (a, b, t) => a + (b - a) * t;
+      const easeInOutCubic = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
+      const easeOutCubic = (t) => 1 - Math.pow(1 - t, 3);
+
+      // State
+      let activeColIdx = 0;
+      let colTransPhase = 'idle'; // 'idle' | 'out' | 'in'
+      let colTransStart = 0;
+      let colTransDir = 1;
+      let pendingColIdx = -1;
+      let lastWheelSwitchT = 0;
+
+      let base = 0;
+      let fling = 0;
+      let autoWeight = 1;
+      let dragging = false;
+      let pointerDown = false;
+      let pointerId = null;
+      let gestureAxis = null; // null | 'x' | 'y'
+      let downX = 0;
+      let downY = 0;
+      let lastX = 0;
+      let lastY = 0;
+      let lastPointerT = 0;
+      let vel = 0;
+      let velY = 0;
+      let swipePreviewY = 0;
+      let suppressClickUntil = 0;
+
+      let openIndex = -1;
+      let detailTargetD = 0;
+      let detailStartD = 0;
+      let detailAnimStart = 0;
+      let detailD = 0;
+      let activeDot = 0;
+
+      let entered = (isReduced() || skipIntro) ? 1 : 0;
+      let entranceStart = 0;
+      let entranceRunning = false;
+
+      const STORAGE_KEY = 'armin_order_items_v2';
+      let orderItems = [];
+      let orderPageOpen = false;
+      let orderCount = 0;
+      let addResetTimer = 0;
+
+      let currentIdxStr = '01';
+      let rollTimer = 0;
+
+      let bounceStart = 0;
+      let bounceItem = -1;
+
+      function getCurrentCollection() {
+        return COLLECTIONS[activeColIdx];
+      }
+
+      function getCollectionById(id) {
+        return COLLECTIONS.find((c) => c.id === id) || COLLECTIONS[0];
+      }
+
+      function getItemCutCount(item) {
+        if (item.variants && item.variants.length > 0) return item.variants.length;
+        if (item.cuts && item.cuts.length > 0) return item.cuts.length;
+        return 1;
+      }
+
+      function getItemCutInfo(item, cutIdx) {
+        if (item.variants && item.variants.length > 0) {
+          const safeIdx = clamp(cutIdx, 0, item.variants.length - 1);
+          const v = item.variants[safeIdx];
+          return {
+            index: safeIdx,
+            count: item.variants.length,
+            label: v.label,
+            cssVar: v.cssVar,
+            filter: 'url(#clean)',
+            desc: v.desc,
+            color: CUT_COLORS[safeIdx] || CUT_COLORS[0]
+          };
+        }
+        const list = item.cuts && item.cuts.length > 0 ? item.cuts : [{ label: 'Classic', desc: '' }];
+        const safeIdx = clamp(cutIdx, 0, list.length - 1);
+        const c = list[safeIdx];
+        return {
+          index: safeIdx,
+          count: list.length,
+          label: c.label,
+          cssVar: item.cssVar,
+          filter: CUT_FILTERS[safeIdx % CUT_FILTERS.length],
+          desc: c.desc,
+          color: CUT_COLORS[safeIdx % CUT_COLORS.length]
+        };
+      }
+
+      function loadSavedOrder() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return;
+          const parsed = JSON.parse(raw);
+          if (!Array.isArray(parsed)) return;
+          orderItems = parsed
+            .filter((entry) => {
+              if (!entry || typeof entry.key !== 'string' || typeof entry.collectionId !== 'string') {
+                return false;
+              }
+              const col = COLLECTIONS.find((c) => c.id === entry.collectionId);
+              if (!col) return false;
+              if (!Number.isInteger(entry.itemIndex) || entry.itemIndex < 0 || entry.itemIndex >= col.items.length) {
+                return false;
+              }
+              const item = col.items[entry.itemIndex];
+              return (
+                Number.isInteger(entry.cut) &&
+                entry.cut >= 0 &&
+                entry.cut < getItemCutCount(item) &&
+                Number.isInteger(entry.qty) &&
+                entry.qty > 0
+              );
+            })
+            .map((entry) => {
+              const col = getCollectionById(entry.collectionId);
+              const item = col.items[entry.itemIndex];
+              const info = getItemCutInfo(item, entry.cut);
+              return {
+                ...entry,
+                cutName: info.label,
+                name: item.name,
+                cat: item.cat,
+                unitWeightKg: item.unitWeightKg,
+                weightLabel: item.weightLabel
+              };
+            });
+        } catch (_) {
+          orderItems = [];
+        }
+      }
+
+      function saveOrder() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(orderItems));
+        } catch (_) {
+          // ignore storage quota errors
+        }
+      }
+
+      function getTotalPacks() {
+        return orderItems.reduce((sum, item) => sum + item.qty, 0);
+      }
+
+      function formatWeightKg(kg) {
+        if (kg > 0 && kg < 1) return `${Math.round(kg * 1000)}g`;
+        const rounded = Math.round(kg * 10) / 10;
+        return Number.isInteger(rounded) ? `${rounded} kg` : `${rounded.toFixed(1)} kg`;
+      }
+
+      function syncBagBadge(animateBounce = false) {
+        orderCount = getTotalPacks();
+        bagBadge.textContent = String(orderCount);
+        bagBadge.classList.toggle('show', orderCount > 0);
+        bagBtn.setAttribute(
+          'aria-label',
+          `Order bag, ${orderCount} ${orderCount === 1 ? 'item' : 'items'}`
+        );
+
+        if (animateBounce && !isReduced()) {
+          bagBtn.animate(
+            [
+              { transform: 'scale(1) rotate(0deg)' },
+              { transform: 'scale(1.28) rotate(-8deg)', offset: 0.36 },
+              { transform: 'scale(0.94) rotate(4deg)', offset: 0.7 },
+              { transform: 'scale(1) rotate(0deg)' }
+            ],
+            { duration: 520, easing: 'ease-out' }
+          );
+          bagBadge.animate(
+            [
+              { transform: 'scale(1)' },
+              { transform: 'scale(1.45)', offset: 0.45 },
+              { transform: 'scale(1)' }
+            ],
+            { duration: 420, delay: 60, easing: 'ease-out' }
+          );
+        }
+      }
+
+      function addLineToOrder(itemIdx) {
+        const col = getCurrentCollection();
+        const cfg = col.items[itemIdx];
+        const cutInfo = getItemCutInfo(cfg, cfg.cut);
+        const key = `${col.id}:${itemIdx}:${cutInfo.index}`;
+        const existing = orderItems.find((entry) => entry.key === key);
+        if (existing) {
+          existing.qty += 1;
+        } else {
+          orderItems.push({
+            key,
+            collectionId: col.id,
+            itemIndex: itemIdx,
+            cut: cutInfo.index,
+            cutName: cutInfo.label,
+            name: cfg.name,
+            cat: cfg.cat,
+            unitWeightKg: cfg.unitWeightKg,
+            weightLabel: cfg.weightLabel,
+            qty: 1
+          });
+        }
+        saveOrder();
+        if (orderPageOpen) renderOrderPage();
+      }
+
+      function updateLineQty(key, delta) {
+        orderItems = orderItems
+          .map((entry) => (entry.key === key ? { ...entry, qty: entry.qty + delta } : entry))
+          .filter((entry) => entry.qty > 0);
+        saveOrder();
+        syncBagBadge(false);
+        renderOrderPage();
+      }
+
+      function removeLine(key) {
+        orderItems = orderItems.filter((entry) => entry.key !== key);
+        saveOrder();
+        syncBagBadge(false);
+        renderOrderPage();
+      }
+
+      function renderOrderPage() {
+        const totalPacks = getTotalPacks();
+        const totalWeight = orderItems.reduce((sum, item) => sum + item.qty * item.unitWeightKg, 0);
+
+        ordLinesVal.textContent = String(orderItems.length);
+        ordPacksVal.textContent = String(totalPacks);
+        ordWeightVal.textContent = totalWeight === 0 ? '0 kg' : formatWeightKg(totalWeight);
+
+        const isEmpty = orderItems.length === 0;
+        ordEmpty.hidden = !isEmpty;
+        ordClearBtn.hidden = isEmpty;
+        ordContinueWrap.hidden = isEmpty;
+        ordList.innerHTML = '';
+
+        orderItems.forEach((item) => {
+          const col = getCollectionById(item.collectionId);
+          const cfg = col.items[item.itemIndex] || col.items[0];
+          const cutInfo = getItemCutInfo(cfg, item.cut);
+          const li = document.createElement('li');
+          li.className = 'ord-row';
+          li.dataset.orderKey = item.key;
+
+          const thumb = document.createElement('div');
+          thumb.className = 'ord-thumb';
+          thumb.style.backgroundImage = cutInfo.cssVar;
+          thumb.style.filter = cutInfo.filter;
+          thumb.setAttribute('aria-hidden', 'true');
+
+          const info = document.createElement('div');
+          const catEl = document.createElement('p');
+          catEl.className = 'ord-info-cat';
+          catEl.textContent = item.cat;
+
+          const titleEl = document.createElement('h3');
+          titleEl.className = 'ord-info-title';
+          titleEl.textContent = `${item.cutName} — ${item.name}`;
+
+          const metaEl = document.createElement('p');
+          metaEl.className = 'ord-info-meta';
+          const dot = document.createElement('span');
+          dot.className = 'ord-cut-dot';
+          dot.style.background = cutInfo.color;
+          dot.setAttribute('aria-hidden', 'true');
+          const metaText = document.createElement('span');
+          metaText.textContent = `${item.cutName} · ${item.weightLabel} per pack`;
+          metaEl.appendChild(dot);
+          metaEl.appendChild(metaText);
+
+          info.appendChild(catEl);
+          info.appendChild(titleEl);
+          info.appendChild(metaEl);
+
+          const right = document.createElement('div');
+          right.className = 'ord-row-right';
+
+          const stepper = document.createElement('div');
+          stepper.className = 'ord-stepper';
+
+          const decBtn = document.createElement('button');
+          decBtn.className = 'ord-step-btn';
+          decBtn.type = 'button';
+          decBtn.textContent = '−';
+          decBtn.setAttribute('aria-label', `Decrease quantity of ${item.cutName} — ${item.name}`);
+          decBtn.addEventListener('click', () => updateLineQty(item.key, -1));
+
+          const qtyEl = document.createElement('span');
+          qtyEl.className = 'ord-qty';
+          qtyEl.textContent = String(item.qty);
+
+          const incBtn = document.createElement('button');
+          incBtn.className = 'ord-step-btn';
+          incBtn.type = 'button';
+          incBtn.textContent = '+';
+          incBtn.setAttribute('aria-label', `Increase quantity of ${item.cutName} — ${item.name}`);
+          incBtn.addEventListener('click', () => updateLineQty(item.key, 1));
+
+          stepper.appendChild(decBtn);
+          stepper.appendChild(qtyEl);
+          stepper.appendChild(incBtn);
+
+          const sub = document.createElement('div');
+          sub.className = 'ord-row-sub';
+
+          const lineWeight = document.createElement('span');
+          lineWeight.textContent = formatWeightKg(item.qty * item.unitWeightKg);
+
+          const remBtn = document.createElement('button');
+          remBtn.className = 'ord-remove-btn';
+          remBtn.type = 'button';
+          remBtn.textContent = 'REMOVE';
+          remBtn.setAttribute('aria-label', `Remove ${item.cutName} — ${item.name}`);
+          remBtn.addEventListener('click', () => removeLine(item.key));
+
+          sub.appendChild(lineWeight);
+          sub.appendChild(remBtn);
+
+          right.appendChild(stepper);
+          right.appendChild(sub);
+
+          li.appendChild(thumb);
+          li.appendChild(info);
+          li.appendChild(right);
+          ordList.appendChild(li);
+        });
+      }
+
+      function openOrderPage() {
+        orderPageOpen = true;
+        ordGrid.hidden = false;
+        ordReceipt.hidden = true;
+        ordError.textContent = '';
+        syncBagBadge(false);
+        renderOrderPage();
+        orderPage.hidden = false;
+        orderPage.scrollTop = 0;
+        void orderPage.offsetHeight;
+        orderPage.classList.add('open');
+        bagBtn.setAttribute('aria-expanded', 'true');
+        ordCloseBtn.focus({ preventScroll: true });
+      }
+
+      function closeOrderPage() {
+        if (!orderPageOpen) return;
+        orderPageOpen = false;
+        orderPage.classList.remove('open');
+        bagBtn.setAttribute('aria-expanded', 'false');
+        const delay = isReduced() ? 0 : 340;
+        setTimeout(() => {
+          if (!orderPageOpen) orderPage.hidden = true;
+        }, delay);
+        bagBtn.focus({ preventScroll: true });
+      }
+
+      loadSavedOrder();
+      syncBagBadge(false);
+      bagBtn.setAttribute('aria-controls', 'orderPage');
+      bagBtn.setAttribute('aria-expanded', 'false');
+
+      // Build 6 ring item DOM shells (artwork dynamically reflects active collection)
+      const itemNodes = Array.from({ length: N }, (_, i) => {
+        const el = document.createElement('div');
+        el.className = 'item';
+        el.setAttribute('role', 'button');
+        el.setAttribute('tabindex', '0');
+        el.dataset.index = String(i);
+
+        const art = document.createElement('div');
+        art.className = 'art';
+
+        const art2 = document.createElement('div');
+        art2.className = 'art2';
+
+        el.appendChild(art);
+        el.appendChild(art2);
+        ringItemsEl.appendChild(el);
+
+        const node = { el, art, art2, swapTimer: 0 };
+
+        el.addEventListener('pointerenter', () => {
+          if (openIndex >= 0 || detailD > 0.01 || colTransPhase !== 'idle') return;
+          const cfg = getCurrentCollection().items[i];
+          setIndex(String(i + 1).padStart(2, '0'), cfg.brand);
+        });
+
+        el.addEventListener('pointerleave', () => {
+          if (openIndex >= 0 || detailD > 0.01 || colTransPhase !== 'idle') return;
+          const first = getCurrentCollection().items[0];
+          setIndex('01', first.brand);
+        });
+
+        el.addEventListener('click', (e) => {
+          if (performance.now() < suppressClickUntil) return;
+          if (openIndex >= 0 || colTransPhase !== 'idle') return;
+          e.stopPropagation();
+          openDetail(i);
+        });
+
+        el.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            if (openIndex < 0 && colTransPhase === 'idle') openDetail(i);
+          }
+        });
+
+        return node;
+      });
+
+      function updateItemAria(i, node = itemNodes[i]) {
+        const cfg = getCurrentCollection().items[i];
+        const cutInfo = getItemCutInfo(cfg, cfg.cut);
+        node.el.setAttribute('aria-label', `${cutInfo.label} — ${cfg.name}`);
+      }
+
+      function applyCollectionDom(colIdx, resetRing = true) {
+        activeColIdx = clamp(colIdx, 0, COLLECTIONS.length - 1);
+        const col = getCurrentCollection();
+
+        hero.dataset.collection = col.id;
+        ghostWord.textContent = col.ghost;
+        ghostWord.classList.toggle('long', Boolean(col.ghostLong));
+        lblLeft.textContent = col.leftLabel;
+        lblRight.innerHTML = `${col.rightLines[0]}<br />${col.rightLines[1]}`;
+        lblVert.textContent = col.vertLabel;
+
+        colBtns.forEach((btn, idx) => {
+          const isActive = idx === activeColIdx;
+          btn.classList.toggle('active', isActive);
+          if (isActive) {
+            btn.setAttribute('aria-current', 'true');
+          } else {
+            btn.removeAttribute('aria-current');
+          }
+        });
+
+        col.items.forEach((cfg, i) => {
+          const node = itemNodes[i];
+          if (node.swapTimer) {
+            clearTimeout(node.swapTimer);
+            node.swapTimer = 0;
+          }
+          const cutInfo = getItemCutInfo(cfg, cfg.cut);
+          node.art.style.backgroundImage = cutInfo.cssVar;
+          node.art.style.filter = cutInfo.filter;
+          node.art2.classList.remove('swap');
+          node.art2.style.opacity = '0';
+          node.art2.style.backgroundImage = cutInfo.cssVar;
+          updateItemAria(i, node);
+        });
+
+        if (resetRing) {
+          base = 0;
+          fling = 0;
+          autoWeight = 1;
+        }
+
+        setIndex('01', col.items[0].brand);
+      }
+
+      function switchCollection(targetIdx, dirHint) {
+        const clamped = clamp(targetIdx, 0, COLLECTIONS.length - 1);
+        if (orderPageOpen || openIndex >= 0 || detailD > 0.01) return false;
+        if (clamped === activeColIdx && colTransPhase === 'idle') return false;
+        if (colTransPhase === 'out' && pendingColIdx === clamped) return false;
+
+        const dir = dirHint || (clamped > activeColIdx ? 1 : -1);
+
+        if (isReduced()) {
+          applyCollectionDom(clamped, true);
+          colTransPhase = 'idle';
+          pendingColIdx = -1;
+          return true;
+        }
+
+        pendingColIdx = clamped;
+        colTransDir = dir;
+        colTransPhase = 'out';
+        colTransStart = performance.now();
+        fling = 0;
+        return true;
+      }
+
+      function stepCollection(delta) {
+        const nextIdx = clamp(activeColIdx + (delta > 0 ? 1 : -1), 0, COLLECTIONS.length - 1);
+        if (nextIdx === activeColIdx) return false;
+        return switchCollection(nextIdx, delta > 0 ? 1 : -1);
+      }
+
+      colBtns.forEach((btn, idx) => {
+        btn.addEventListener('click', () => {
+          if (openIndex >= 0 || detailD > 0.01 || orderPageOpen) return;
+          switchCollection(idx);
+        });
+      });
+
+      // Initialize first collection (400g Pasta)
+      applyCollectionDom(0, true);
+
+      function getStageU() {
+        return stage.getBoundingClientRect().width / 1440 || 1;
+      }
+
+      function getDetailTarget() {
+        const isPortraitPhone = window.innerWidth <= 820 && window.innerHeight >= 521;
+        return isPortraitPhone
+          ? { x: 716, y: 300, scale: 0.86, isPortraitPhone: true }
+          : { x: 470, y: 425, scale: 1.12, isPortraitPhone: false };
+      }
+
+      function positionCloseButton() {
+        const target = getDetailTarget();
+        const cx = target.x + 205 * target.scale;
+        const cy = target.y - 200 * target.scale;
+        closeBtn.style.left = `calc(${cx} * var(--u))`;
+        closeBtn.style.top = `calc(${cy} * var(--u))`;
+      }
+
+      function setIndex(numStr, brandTop) {
+        idxLineTop.textContent = brandTop;
+        if (numStr === currentIdxStr) return;
+        currentIdxStr = numStr;
+
+        if (rollTimer) {
+          clearTimeout(rollTimer);
+          rollTimer = 0;
+        }
+
+        if (isReduced()) {
+          idxNum.style.transition = 'none';
+          idxNum.style.transform = 'translateY(0)';
+          idxNum.textContent = numStr;
+          return;
+        }
+
+        idxNum.style.transition = 'transform .7s cubic-bezier(.65,0,.35,1)';
+        idxNum.style.transform = 'translateY(-110%)';
+
+        rollTimer = setTimeout(() => {
+          idxNum.style.transition = 'none';
+          idxNum.textContent = numStr;
+          idxNum.style.transform = 'translateY(110%)';
+          void idxNum.offsetHeight;
+          idxNum.style.transition = 'transform .7s cubic-bezier(.65,0,.35,1)';
+          idxNum.style.transform = 'translateY(0)';
+          rollTimer = 0;
+        }, 300);
+      }
+
+      function populatePanel(i) {
+        const cfg = getCurrentCollection().items[i];
+        const cutInfo = getItemCutInfo(cfg, cfg.cut);
+        cfg.cut = cutInfo.index;
+        pCat.textContent = cfg.cat;
+        pTitle.textContent = `${cutInfo.label} — ${cfg.name}`;
+        pDesc.textContent = cutInfo.desc;
+        swatchBtns.forEach((btn, idx) => {
+          const isVisible = idx < cutInfo.count;
+          btn.hidden = !isVisible;
+          if (isVisible) {
+            const info = getItemCutInfo(cfg, idx);
+            btn.setAttribute('aria-label', info.label);
+            btn.setAttribute('title', info.label);
+            btn.setAttribute('aria-checked', idx === cfg.cut ? 'true' : 'false');
+          } else {
+            btn.setAttribute('aria-checked', 'false');
+          }
+        });
+      }
+
+      function openDetail(i) {
+        openIndex = i;
+        fling = 0;
+        populatePanel(i);
+        positionCloseButton();
+        hero.classList.add('detail');
+        setIndex(String(i + 1).padStart(2, '0'), getCurrentCollection().items[i].brand);
+
+        detailStartD = detailD;
+        detailTargetD = 1;
+        detailAnimStart = performance.now();
+
+        itemNodes.forEach((n, idx) => {
+          n.el.style.pointerEvents = idx === i ? 'auto' : 'none';
+        });
+
+        setTimeout(() => {
+          if (openIndex === i) closeBtn.focus({ preventScroll: true });
+        }, isReduced() ? 0 : 280);
+      }
+
+      function closeDetail() {
+        if (openIndex < 0) return;
+        const prevIdx = openIndex;
+        hero.classList.remove('detail');
+        detailStartD = detailD;
+        detailTargetD = 0;
+        detailAnimStart = performance.now();
+        setIndex('01', getCurrentCollection().items[0].brand);
+
+        setTimeout(() => {
+          if (detailTargetD === 0 && itemNodes[prevIdx]) {
+            itemNodes[prevIdx].el.focus({ preventScroll: true });
+          }
+        }, isReduced() ? 0 : 120);
+      }
+
+      closeBtn.addEventListener('click', closeDetail);
+
+      window.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          if (orderPageOpen) {
+            e.preventDefault();
+            closeOrderPage();
+          } else if (openIndex >= 0) {
+            e.preventDefault();
+            closeDetail();
+          }
+          return;
+        }
+
+        if (orderPageOpen || openIndex >= 0 || detailD > 0.01) return;
+        const tag = document.activeElement && document.activeElement.tagName;
+        if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+
+        if (e.key === 'ArrowDown' || e.key === 'PageDown') {
+          e.preventDefault();
+          stepCollection(1);
+        } else if (e.key === 'ArrowUp' || e.key === 'PageUp') {
+          e.preventDefault();
+          stepCollection(-1);
+        } else if (e.key === 'ArrowRight') {
+          e.preventDefault();
+          fling = clamp(fling - 0.045, -0.09, 0.09);
+          autoWeight = 0;
+        } else if (e.key === 'ArrowLeft') {
+          e.preventDefault();
+          fling = clamp(fling + 0.045, -0.09, 0.09);
+          autoWeight = 0;
+        }
+      });
+
+      // Swatches
+      swatchBtns.forEach((btn, cutIdx) => {
+        btn.addEventListener('click', () => {
+          if (openIndex < 0) return;
+          selectCut(openIndex, cutIdx);
+        });
+        btn.addEventListener('keydown', (e) => {
+          if (openIndex < 0) return;
+          const count = getItemCutCount(getCurrentCollection().items[openIndex]);
+          if (e.key === 'ArrowRight' || e.key === 'ArrowDown') {
+            e.preventDefault();
+            const next = (cutIdx + 1) % count;
+            swatchBtns[next].focus();
+            selectCut(openIndex, next);
+          } else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') {
+            e.preventDefault();
+            const prev = (cutIdx - 1 + count) % count;
+            swatchBtns[prev].focus();
+            selectCut(openIndex, prev);
+          }
+        });
+      });
+
+      function selectCut(itemIdx, cutIdx) {
+        const cfg = getCurrentCollection().items[itemIdx];
+        const count = getItemCutCount(cfg);
+        if (cutIdx < 0 || cutIdx >= count) return;
+        if (cfg.cut === cutIdx) return;
+
+        cfg.cut = cutIdx;
+        const node = itemNodes[itemIdx];
+        const cutInfo = getItemCutInfo(cfg, cutIdx);
+
+        pTitle.textContent = `${cutInfo.label} — ${cfg.name}`;
+        pDesc.textContent = cutInfo.desc;
+        updateItemAria(itemIdx, node);
+        swatchBtns.forEach((b, idx) => {
+          b.setAttribute('aria-checked', idx === cutIdx ? 'true' : 'false');
+        });
+
+        if (node.swapTimer) {
+          clearTimeout(node.swapTimer);
+          node.swapTimer = 0;
+        }
+
+        if (isReduced()) {
+          node.art.style.backgroundImage = cutInfo.cssVar;
+          node.art.style.filter = cutInfo.filter;
+          node.art2.classList.remove('swap');
+          node.art2.style.opacity = '0';
+          return;
+        }
+
+        node.art2.classList.remove('swap');
+        node.art2.style.opacity = '0';
+        node.art2.style.backgroundImage = cutInfo.cssVar;
+        node.art2.style.filter = cutInfo.filter;
+        void node.art2.offsetHeight;
+        node.art2.style.opacity = '';
+        node.art2.classList.add('swap');
+
+        node.swapTimer = setTimeout(() => {
+          node.art.style.backgroundImage = cutInfo.cssVar;
+          node.art.style.filter = cutInfo.filter;
+          node.art2.classList.remove('swap');
+          node.art2.style.opacity = '0';
+          node.swapTimer = 0;
+
+          bounceItem = itemIdx;
+          bounceStart = performance.now();
+        }, 360);
+      }
+
+      // Add to order & fly animation
+      addBtn.addEventListener('click', () => {
+        if (openIndex < 0) return;
+
+        const itemIdx = openIndex;
+        const cfg = getCurrentCollection().items[itemIdx];
+        const cutInfo = getItemCutInfo(cfg, cfg.cut);
+
+        addLineToOrder(itemIdx);
+
+        addBtn.textContent = 'ADDED TO ORDER ✓';
+        if (addResetTimer) clearTimeout(addResetTimer);
+        addResetTimer = setTimeout(() => {
+          addBtn.textContent = 'ADD TO ORDER →';
+          addResetTimer = 0;
+        }, 1800);
+
+        if (isReduced()) {
+          syncBagBadge(false);
+          return;
+        }
+
+        const packRect = itemNodes[itemIdx].el.getBoundingClientRect();
+        const bagRect = bagBtn.getBoundingClientRect();
+
+        const fly = document.createElement('div');
+        fly.className = 'fly';
+        fly.style.left = `${packRect.left}px`;
+        fly.style.top = `${packRect.top}px`;
+        fly.style.width = `${packRect.width}px`;
+        fly.style.height = `${packRect.height}px`;
+        fly.style.backgroundImage = cutInfo.cssVar;
+        fly.style.filter = `${cutInfo.filter} drop-shadow(0 10px 14px rgba(90,70,60,.18))`;
+        document.body.appendChild(fly);
+
+        const startX = packRect.left;
+        const startY = packRect.top;
+        const endX = bagRect.left + bagRect.width / 2 - packRect.width / 2;
+        const endY = bagRect.top + bagRect.height / 2 - packRect.height / 2;
+        const ctrlX = startX + 0.62 * (endX - startX);
+        const ctrlY = Math.max(0, Math.min(startY, endY) - 0.12 * packRect.height);
+        const endScale = Math.max(0.04, (bagRect.width * 0.9) / packRect.width);
+
+        const frames = [];
+        const steps = 25;
+        for (let k = 0; k < steps; k++) {
+          const t = k / (steps - 1);
+          const inv = 1 - t;
+          const bx = inv * inv * startX + 2 * inv * t * ctrlX + t * t * endX;
+          const by = inv * inv * startY + 2 * inv * t * ctrlY + t * t * endY;
+          const dx = bx - startX;
+          const dy = by - startY;
+
+          let sc;
+          if (t <= 0.12) {
+            sc = 1 + 0.06 * Math.sin((t / 0.12) * (Math.PI / 2));
+          } else {
+            const u = (t - 0.12) / 0.88;
+            sc = 1.06 + (endScale - 1.06) * Math.pow(u, 0.55);
+          }
+
+          const rot = -14 * Math.sin(Math.PI * t);
+          const op = t <= 0.9 ? 1 : 1 - 0.6 * ((t - 0.9) / 0.1);
+          frames.push({
+            transform: `translate3d(${dx.toFixed(2)}px, ${dy.toFixed(2)}px, 0) scale(${sc.toFixed(4)}) rotate(${rot.toFixed(2)}deg)`,
+            opacity: Number(op.toFixed(3))
+          });
+        }
+
+        const anim = fly.animate(frames, {
+          duration: 950,
+          easing: 'cubic-bezier(.45,0,.25,1)',
+          fill: 'forwards'
+        });
+
+        anim.onfinish = () => {
+          fly.remove();
+          syncBagBadge(true);
+        };
+      });
+
+      bagBtn.addEventListener('click', openOrderPage);
+      ordBrandBtn.addEventListener('click', closeOrderPage);
+      ordBackBtn.addEventListener('click', closeOrderPage);
+      ordCloseBtn.addEventListener('click', closeOrderPage);
+      ordExploreBtn.addEventListener('click', closeOrderPage);
+      ordContinueBtn.addEventListener('click', closeOrderPage);
+      ordDoneBtn.addEventListener('click', closeOrderPage);
+
+      ordClearBtn.addEventListener('click', () => {
+        orderItems = [];
+        saveOrder();
+        syncBagBadge(false);
+        renderOrderPage();
+      });
+
+      ordForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = ordName.value.trim();
+        const phone = ordPhone.value.trim();
+        const address = ordAddress.value.trim();
+
+        if (orderItems.length === 0) {
+          ordError.textContent = 'Add at least one product before placing an order.';
+          return;
+        }
+        if (!name) {
+          ordError.textContent = 'Please enter your name or business name.';
+          ordName.focus();
+          return;
+        }
+        if (!phone || phone.length < 6) {
+          ordError.textContent = 'Please enter a valid contact phone number.';
+          ordPhone.focus();
+          return;
+        }
+        if (!address) {
+          ordError.textContent = 'Please enter your city or delivery address.';
+          ordAddress.focus();
+          return;
+        }
+
+        ordError.textContent = '';
+        const submittedItems = orderItems.slice();
+        const totalPacks = getTotalPacks();
+        const totalWeight = submittedItems.reduce((sum, item) => sum + item.qty * item.unitWeightKg, 0);
+        const refCode = `ARM-${String(Math.floor(1000 + Math.random() * 9000))}`;
+
+        ordReceiptRef.textContent = `ORDER ${refCode} CONFIRMED`;
+        ordReceiptTitle.textContent = `Thank you, ${name}.`;
+        ordReceiptMeta.textContent = `${totalPacks} ${totalPacks === 1 ? 'pack' : 'packs'} (${formatWeightKg(totalWeight)}) scheduled for dispatch from Shadian Industrial Park, Mazar-i-Sharif to ${address}. We will confirm delivery via ${phone}.`;
+
+        ordReceiptLines.innerHTML = '';
+        submittedItems.forEach((item) => {
+          const li = document.createElement('li');
+          li.className = 'ord-receipt-line';
+          const left = document.createElement('span');
+          left.textContent = `${item.cutName} — ${item.name} × ${item.qty}`;
+          const right = document.createElement('span');
+          right.textContent = formatWeightKg(item.qty * item.unitWeightKg);
+          li.appendChild(left);
+          li.appendChild(right);
+          ordReceiptLines.appendChild(li);
+        });
+
+        orderItems = [];
+        saveOrder();
+        syncBagBadge(false);
+        ordForm.reset();
+
+        ordGrid.hidden = true;
+        ordReceipt.hidden = false;
+        orderPage.scrollTop = 0;
+        ordDoneBtn.focus({ preventScroll: true });
+      });
+
+      // Horizontal Swipe / Drag (Brands) + Vertical Swipe (Collections)
+      stage.addEventListener('pointerdown', (e) => {
+        if (e.button !== 0) return;
+        if (openIndex >= 0 || detailD > 0.01 || orderPageOpen || colTransPhase !== 'idle') return;
+        pointerDown = true;
+        dragging = false;
+        gestureAxis = null;
+        pointerId = e.pointerId;
+        downX = e.clientX;
+        downY = e.clientY;
+        lastX = e.clientX;
+        lastY = e.clientY;
+        lastPointerT = performance.now();
+        vel = 0;
+        velY = 0;
+        fling = 0;
+      });
+
+      window.addEventListener('pointermove', (e) => {
+        if (!pointerDown || e.pointerId !== pointerId) return;
+        const now = performance.now();
+        const dtMs = Math.max(1, now - lastPointerT);
+        const totalDx = e.clientX - downX;
+        const totalDy = e.clientY - downY;
+
+        if (!gestureAxis) {
+          if (Math.max(Math.abs(totalDx), Math.abs(totalDy)) < 8) return;
+          gestureAxis = Math.abs(totalDx) >= Math.abs(totalDy) ? 'x' : 'y';
+          dragging = true;
+          stage.classList.add('dragging');
+          try {
+            stage.setPointerCapture(pointerId);
+          } catch (_) {
+            // ignore capture edge cases
+          }
+        }
+
+        if (gestureAxis === 'x') {
+          const u = getStageU();
+          const dxDesign = (e.clientX - lastX) / u;
+          const dTheta = dxDesign / R;
+          base += dTheta;
+          const instV = dTheta * (16.7 / dtMs);
+          vel = 0.6 * vel + 0.4 * instV;
+        } else if (gestureAxis === 'y') {
+          const stepDy = e.clientY - lastY;
+          const instVy = stepDy / dtMs;
+          velY = 0.6 * velY + 0.4 * instVy;
+          swipePreviewY = clamp(totalDy * 0.24, -64, 64);
+        }
+
+        lastX = e.clientX;
+        lastY = e.clientY;
+        lastPointerT = now;
+      });
+
+      function endDrag(e) {
+        if (!pointerDown || e.pointerId !== pointerId) return;
+        pointerDown = false;
+        const totalDy = e.clientY - downY;
+        const axis = gestureAxis;
+        gestureAxis = null;
+
+        if (dragging) {
+          dragging = false;
+          stage.classList.remove('dragging');
+          try {
+            stage.releasePointerCapture(pointerId);
+          } catch (_) {
+            // ignore
+          }
+          suppressClickUntil = performance.now() + 120;
+
+          if (axis === 'x') {
+            fling = clamp(vel, -0.12, 0.12);
+            autoWeight = 0;
+          } else if (axis === 'y') {
+            if (totalDy <= -46 || (totalDy < -18 && velY <= -0.35)) {
+              stepCollection(1);
+            } else if (totalDy >= 46 || (totalDy > 18 && velY >= 0.35)) {
+              stepCollection(-1);
+            }
+            swipePreviewY = 0;
+          }
+        }
+        pointerId = null;
+      }
+
+      window.addEventListener('pointerup', endDrag);
+      window.addEventListener('pointercancel', endDrag);
+
+      // Vertical scroll swaps collections; horizontal scroll explores brands on ring
+      hero.addEventListener(
+        'wheel',
+        (e) => {
+          if (openIndex >= 0 || detailD > 0.01 || orderPageOpen) return;
+          const absX = Math.abs(e.deltaX);
+          const absY = Math.abs(e.deltaY);
+          if (absY >= absX && absY >= 14) {
+            e.preventDefault();
+            const now = performance.now();
+            if (now - lastWheelSwitchT < 580 || colTransPhase !== 'idle') return;
+            if (stepCollection(e.deltaY > 0 ? 1 : -1)) {
+              lastWheelSwitchT = now;
+            }
+          } else if (absX > absY && absX >= 2) {
+            e.preventDefault();
+            fling = clamp(fling + e.deltaX * 0.00018, -0.08, 0.08);
+            autoWeight = 0;
+          }
+        },
+        { passive: false }
+      );
+
+      // Entrance animation
+      const rvEls = Array.from(document.querySelectorAll('[data-rv]'));
+      if (!isReduced() && !skipIntro) {
+        rvEls.forEach((el) => el.classList.add('rv'));
+      }
+
+      function runEntrance() {
+        if (isReduced() || skipIntro) {
+          rvEls.forEach((el) => el.classList.remove('rv'));
+          entered = 1;
+          return;
+        }
+
+        rvEls.forEach((el) => {
+          const order = Number(el.dataset.rv);
+          const isGhost = order === 6;
+          const rise = isGhost ? 40 : 14;
+          const duration = isGhost ? 1400 : 1000;
+          const delay = isGhost ? 150 : 80 + 60 * order;
+
+          const computed = getComputedStyle(el).transform;
+          const restTransform = computed && computed !== 'none' ? computed : '';
+          const startTransform = restTransform ? `translateY(${rise}px) ${restTransform}` : `translateY(${rise}px)`;
+
+          const anim = el.animate(
+            [
+              { opacity: 0, transform: startTransform },
+              { opacity: 1, transform: restTransform || 'none' }
+            ],
+            {
+              duration,
+              delay,
+              easing: 'cubic-bezier(.22,1,.36,1)',
+              fill: 'both'
+            }
+          );
+
+          anim.onfinish = () => {
+            el.classList.remove('rv');
+            anim.cancel();
+          };
+        });
+
+        entranceStart = performance.now() + 300;
+        entranceRunning = true;
+      }
+
+      function collectUrls(cols) {
+        const urls = [];
+        cols.forEach((col) => {
+          col.items.forEach((item) => {
+            if (item.variants) {
+              item.variants.forEach((v) => urls.push(v.src));
+            } else {
+              urls.push(item.src);
+            }
+          });
+        });
+        return Array.from(new Set(urls));
+      }
+
+      function preloadAndStart() {
+        // Warm other collections gently in background
+        const bgUrls = collectUrls(COLLECTIONS.slice(1));
+        setTimeout(() => {
+          bgUrls.forEach((url) => {
+            const img = new Image();
+            img.src = url;
+          });
+        }, 400);
+
+        if (isReduced() || skipIntro) {
+          runEntrance();
+          return;
+        }
+        let started = false;
+        const startOnce = () => {
+          if (started) return;
+          started = true;
+          runEntrance();
+        };
+
+        const timer = setTimeout(startOnce, 2500);
+        const firstUrls = collectUrls([COLLECTIONS[0]]);
+        let remaining = firstUrls.length;
+        firstUrls.forEach((url) => {
+          const img = new Image();
+          const done = () => {
+            remaining -= 1;
+            if (remaining <= 0) {
+              clearTimeout(timer);
+              startOnce();
+            }
+          };
+          img.onload = done;
+          img.onerror = done;
+          img.src = url;
+        });
+      }
+
+      // Main animation loop
+      let lastFrameT = performance.now();
+
+      function tick(now) {
+        const dt = Math.min(0.05, Math.max(0, (now - lastFrameT) / 1000));
+        lastFrameT = now;
+
+        if (!document.hidden) {
+          // Entrance progress
+          if (entranceRunning) {
+            const elapsed = now - entranceStart;
+            if (elapsed >= 0) {
+              entered = clamp(elapsed / 1600, 0, 1);
+              if (entered >= 1) entranceRunning = false;
+            }
+          }
+
+          // Collection vertical swap phases
+          if (colTransPhase === 'out') {
+            const rawOut = clamp((now - colTransStart) / 210, 0, 1);
+            if (rawOut >= 1) {
+              if (pendingColIdx >= 0) {
+                applyCollectionDom(pendingColIdx, true);
+                pendingColIdx = -1;
+              }
+              colTransPhase = 'in';
+              colTransStart = now;
+            }
+          } else if (colTransPhase === 'in') {
+            const rawIn = clamp((now - colTransStart) / 360, 0, 1);
+            if (rawIn >= 1) {
+              colTransPhase = 'idle';
+            }
+          }
+
+          // Smoothly decay vertical preview offset when not swiping
+          if (gestureAxis !== 'y' && Math.abs(swipePreviewY) > 0.1) {
+            swipePreviewY *= Math.pow(0.76, dt * 60);
+            if (Math.abs(swipePreviewY) < 0.25) swipePreviewY = 0;
+          }
+
+          // Detail blend
+          if (detailD !== detailTargetD) {
+            const dur = isReduced() ? 1 : DETAIL_MS;
+            const raw = clamp((now - detailAnimStart) / dur, 0, 1);
+            detailD = lerp(detailStartD, detailTargetD, easeInOutCubic(raw));
+            if (raw >= 1) {
+              detailD = detailTargetD;
+              if (detailD === 0) {
+                openIndex = -1;
+                itemNodes.forEach((n) => {
+                  n.el.style.pointerEvents = 'auto';
+                });
+              }
+            }
+          }
+
+          // Ring angular motion
+          const ringFrozen = openIndex >= 0 || detailD > 0 || orderPageOpen || colTransPhase !== 'idle';
+          if (!(dragging && gestureAxis === 'x') && !ringFrozen) {
+            if (Math.abs(fling) >= 0.0005) {
+              base += fling;
+              fling *= Math.pow(0.92, dt * 60);
+              if (Math.abs(fling) < 0.0005) fling = 0;
+            }
+            if (!isReduced()) {
+              autoWeight = Math.min(1, autoWeight + 0.8 * dt);
+              base += OMEGA * dt * autoWeight;
+            }
+          }
+        }
+
+        // Compute vertical collection transition kinematics
+        let transY = swipePreviewY;
+        let transOp = 1;
+        let transScale = 1;
+        let ghostY = swipePreviewY * 0.45;
+        let ghostOp = 1;
+
+        if (colTransPhase === 'out') {
+          const t = easeInOutCubic(clamp((now - colTransStart) / 210, 0, 1));
+          transY = -colTransDir * 54 * t;
+          transOp = 1 - t;
+          transScale = 1 - 0.04 * t;
+          ghostY = -colTransDir * 28 * t;
+          ghostOp = 1 - t;
+        } else if (colTransPhase === 'in') {
+          const t = easeOutCubic(clamp((now - colTransStart) / 360, 0, 1));
+          transY = colTransDir * 54 * (1 - t);
+          transOp = t;
+          transScale = 0.96 + 0.04 * t;
+          ghostY = colTransDir * 28 * (1 - t);
+          ghostOp = t;
+        }
+
+        const u = getStageU();
+        if (entered >= 1) {
+          if (colTransPhase !== 'idle' || Math.abs(ghostY) > 0.05) {
+            ghostWord.style.transform = `translate3d(0, ${(ghostY * u).toFixed(2)}px, 0)`;
+            ghostWord.style.opacity = ghostOp.toFixed(3);
+          } else if (ghostWord.style.transform !== '' || ghostWord.style.opacity !== '') {
+            ghostWord.style.transform = '';
+            ghostWord.style.opacity = '';
+          }
+        }
+
+        // Compute ring poses
+        const target = getDetailTarget();
+        const poses = new Array(N);
+        let frontIdx = 0;
+        let frontCos = -Infinity;
+
+        for (let i = 0; i < N; i++) {
+          const theta = base + i * STEP;
+          const c = Math.cos(theta);
+          const s = Math.sin(theta);
+          const k = (1 + c) / 2;
+          poses[i] = {
+            x: CX + R * s,
+            y: CY + (1 - k) * DROP,
+            scale: S0 * (0.72 + 0.28 * k),
+            rot: TILT * s,
+            zIndex: Math.round(k * 100) + 1,
+            c
+          };
+          if (c > frontCos) {
+            frontCos = c;
+            frontIdx = i;
+          }
+        }
+
+        // Pagination dot
+        const nextDot = frontIdx % 5;
+        if (nextDot !== activeDot) {
+          dotEls[activeDot].classList.remove('active');
+          dotEls[nextDot].classList.add('active');
+          activeDot = nextDot;
+        }
+        dotsEl.style.opacity = String((1 - detailD) * transOp);
+
+        // Floor shadow
+        const shadowTx = (target.x - CX) * 0.82 * detailD;
+        const shadowTy = (target.y - CY) * detailD + (target.isPortraitPhone ? -60 * detailD : 0);
+        const shadowSx = 1 - 0.45 * detailD;
+        shadow.style.transform = `translate3d(${(shadowTx * u).toFixed(2)}px, ${(shadowTy * u).toFixed(2)}px, 0) scaleX(${shadowSx.toFixed(4)})`;
+        shadow.style.opacity = transOp.toFixed(3);
+
+        // Bounce multiplier for cut switch
+        let activeBounce = 1;
+        if (bounceItem >= 0) {
+          const bt = (now - bounceStart) / 420;
+          if (bt >= 1) {
+            bounceItem = -1;
+          } else if (bt >= 0) {
+            activeBounce = 1 + 0.035 * Math.sin(Math.PI * bt);
+          }
+        }
+
+        const chosenRingX = openIndex >= 0 ? poses[openIndex].x : CX;
+
+        for (let i = 0; i < N; i++) {
+          const p = poses[i];
+          const node = itemNodes[i];
+
+          let x = p.x;
+          let y = p.y;
+          let sc = p.scale;
+          let rot = p.rot;
+          let op = 1;
+          let z = p.zIndex;
+
+          if (detailD > 0 && openIndex >= 0) {
+            if (i === openIndex) {
+              x = lerp(p.x, target.x, detailD);
+              y = lerp(p.y, target.y, detailD);
+              sc = lerp(p.scale, target.scale, detailD) * (bounceItem === i ? activeBounce : 1);
+              rot = lerp(p.rot, 0, detailD);
+              z = 300;
+            } else {
+              const dir = p.x < chosenRingX - 0.5 ? -1 : p.x > chosenRingX + 0.5 ? 1 : (i % 2 === 0 ? -1 : 1);
+              x = p.x + dir * 240 * detailD;
+              sc = p.scale * (1 - 0.45 * detailD);
+              op = Math.max(0, 1 - 1.4 * detailD);
+            }
+          }
+
+          if (entered < 1) {
+            const rawE = clamp((entered * 1600 - (1 - p.c) * 260) / 1000, 0, 1);
+            const easedE = easeOutCubic(rawE);
+            y += 36 * (1 - easedE);
+            sc *= 0.95 + 0.05 * easedE;
+            op *= easedE;
+          }
+
+          if (detailD === 0) {
+            y += transY;
+            sc *= transScale;
+            op *= transOp;
+          }
+
+          node.el.style.transform = `translate3d(${(x * u).toFixed(2)}px, ${(y * u).toFixed(2)}px, 0) scale(${sc.toFixed(4)}) rotate(${rot.toFixed(3)}deg)`;
+          node.el.style.opacity = op.toFixed(3);
+          node.el.style.zIndex = String(z);
+        }
+
+        requestAnimationFrame(tick);
+      }
+
+      window.addEventListener('resize', () => {
+        if (openIndex >= 0) positionCloseButton();
+      });
+
+      positionCloseButton();
+      preloadAndStart();
+      requestAnimationFrame(tick);
+    })();
+  </script>
+</body>
+</html>

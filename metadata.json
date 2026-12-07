@@ -1,0 +1,6 @@
+{
+  "name": "ARMIN° — Pure Wheat Macaroni & Pasta",
+  "description": "Armin Food Industries (arminmacaron.af): Premium natural wheat macaroni with zero chemical additives across Armin, Aso, Armin Sharq, and Pahlawan brands.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
